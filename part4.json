@@ -1,0 +1,362 @@
+[
+  {
+    "q": "[BSEB 2019A] The earth _______ round the sun.",
+    "options": [
+      "moves (घूमती है)",
+      "moved (घूमी)",
+      "is moving (घूम रही है)",
+      "was moving (घूम रही थी)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** moves (घूमती है)\n\n**Grammar Rule:** Universal Truth (चिरंतन सत्य) या वैज्ञानिक सिद्धांत को बताने के लिए हमेशा Simple Present Tense (Sub + V1/V5) का प्रयोग होता है। 'The earth' एक singular subject है, इसलिए V5 (moves) का प्रयोग होगा।\n\n**Example:**\nThe earth moves round the sun. (पृथ्वी सूर्य के चारों ओर घूमती है।)\n\n**Identification Trick:** ब्रह्मांडीय सत्य (Universal Truths) जैसे सूर्य, पृथ्वी, तारे आदि से जुड़े वाक्यों में हमेशा V1 या V5 (s/es रूप) ही सही उत्तर होगा।\n\n**Caution:** परीक्षा में 'is moving' (घूम रही है) देकर कंफ्यूज किया जाता है, लेकिन यह वर्तमान का अस्थायी कार्य नहीं बल्कि एक स्थायी चिरंतन सत्य है, इसलिए Simple Present ही आएगा।",
+    "elimination": "**moved (घूमी):** यह Simple Past रूप है। सार्वभौमिक सत्य (Universal Truth) के लिए भूतकाल का उपयोग नहीं किया जाता।\n\n**is moving (घूम रही है):** यह Present Continuous रूप है। यह वर्तमान के अस्थायी कार्य को दिखाता है, लेकिन पृथ्वी का घूमना एक स्थायी सत्य है।\n\n**was moving (घूम रही थी):** यह Past Continuous रूप है। यह दिखाता है कि कार्य अतीत में जारी था, जबकि यह कार्य हमेशा सत्य रहने वाला है।"
+  },
+  {
+    "q": "[BSEB 2020A] I _______ him yesterday.",
+    "options": [
+      "met (मिला)",
+      "meet (मिलना)",
+      "have met (मिला हूँ)",
+      "will meet (मिलूँगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** met (मिला)\n\n**Grammar Rule:** जब वाक्य में कोई भूतकाल का समय बताने वाला शब्द (Adverb of Past Time) जैसे yesterday, ago, last year, in 2020 आदि आए, तो वहां हमेशा Simple Past Tense (Subject + V2) का प्रयोग होता है। 'met' क्रिया 'meet' का V2 रूप है।\n\n**Example:**\nI met him yesterday. (मैं उससे कल मिला।)\n\n**Identification Trick:** वाक्य के अंत में 'yesterday' (कल) देखते ही समझ जाएं कि यह भूतकाल का निश्चित समय है और सीधे क्रिया का दूसरा रूप (V2) चुनें।\n\n**Caution:** ध्यान रखें कि 'yesterday' के साथ कभी भी Present Perfect Tense (have met) का प्रयोग न करें, यह ग्रामर की बहुत बड़ी भूल मानी जाती है।",
+    "elimination": "**meet (मिलना):** यह क्रिया का V1 (Present) रूप है। 'yesterday' भूतकाल को दर्शाता है, इसलिए वर्तमान रूप गलत है।\n\n**have met (मिला हूँ):** यह Present Perfect रूप है। 'yesterday' जैसे निश्चित भूतकालिक समय के साथ Present Perfect का प्रयोग व्याकरण के अनुसार गलत है।\n\n**will meet (मिलूँगा):** यह Simple Future रूप है। बीते हुए कल (yesterday) के लिए भविष्य काल का प्रयोग नहीं किया जाता।"
+  },
+  {
+    "q": "[BSEB 2018] We _______ here since 2015.",
+    "options": [
+      "have been living (रह रहे हैं)",
+      "are living (रह रहे हैं)",
+      "lived (रहे)",
+      "live (रहते हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have been living (रह रहे हैं)\n\n**Grammar Rule:** जब कोई कार्य भूतकाल में शुरू होकर वर्तमान में भी जारी हो, और उसके साथ 'since' या 'for' के साथ समय (Time Expression) दिया गया हो, तो Present Perfect Continuous Tense (has/have been + V-ing) का प्रयोग किया जाता है। 'We' के साथ 'have been living' का प्रयोग होगा।\n\n**Example:**\nWe have been living here since 2015. (हम यहाँ 2015 से रह रहे हैं।)\n\n**Identification Trick:** वाक्य में 'since/for + time' (जैसे since 2015, since morning) देखें। यह परफेक्ट कंटीन्यूअस टेंस का सबसे बड़ा संकेत (trigger) है।\n\n**Caution:** हिंदी में 'रह रहे हैं' सुनकर Present Continuous (are living) चुनने की गलती न करें। यदि समय (since/for) लगा हो, तो Continuous के स्थान पर हमेशा Perfect Continuous आता है।",
+    "elimination": "**are living (रह रहे हैं):** यह Present Continuous रूप है। 'since 2015' की उपस्थिति के कारण continuous tense का प्रयोग यहाँ सर्वथा गलत है।\n\n**lived (रहे):** यह Simple Past रूप है। यह दिखाता है कि कार्य अतीत में समाप्त हो गया, जबकि 'since 2015' दिखाता है कि काम अभी भी जारी है।\n\n**live (रहते हैं):** यह Simple Present रूप है। यह सामान्य आदत या सत्य के लिए आता है, न कि भूतकाल से जारी किसी सतत कार्य के लिए।"
+  },
+  {
+    "q": "[BSEB 2019A] She _______ a sweet song yesterday.",
+    "options": [
+      "sang (गाया)",
+      "sings (गाती है)",
+      "has sung (गाया है)",
+      "is singing (गा रही है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** sang (गाया)\n\n**Grammar Rule:** भूतकाल के निश्चित समय (Yesterday) को व्यक्त करने के लिए हमेशा Simple Past Tense (V2) का प्रयोग होता है। 'sang' क्रिया 'sing' का V2 (दूसरा रूप) है।\n\n**Example:**\nShe sang a sweet song yesterday. (उसने कल एक मधुर गीत गाया।)\n\n**Identification Trick:** वाक्य में 'yesterday' शब्द का प्रयोग हुआ है, जो स्पष्ट रूप से Simple Past Tense (V2) की मांग करता है।\n\n**Caution:** ध्यान रखें कि 'yesterday' के साथ 'has sung' (Present Perfect) का प्रयोग अशुद्ध माना जाता है क्योंकि Present Perfect का उपयोग निश्चित भूतकालिक समय के साथ नहीं होता।",
+    "elimination": "**sings (गाती है):** यह V5 (Simple Present) रूप है, जो दैनिक आदत के लिए आता है, कल की घटना के लिए नहीं।\n\n**has sung (गाया है):** यह Present Perfect रूप है। निश्चित भूतकाल बताने वाले शब्द 'yesterday' के साथ इसका प्रयोग व्याकरण के नियमों के विरुद्ध है।\n\n**is singing (गा रही है):** यह Present Continuous रूप है, जो बोलते समय हो रहे काम के लिए आता है, कल के काम के लिए नहीं।"
+  },
+  {
+    "q": "[BSEB 2019A] When Sita _______ back, we will discuss the problem.",
+    "options": [
+      "comes (आती है)",
+      "will come (आएगी)",
+      "came (आई)",
+      "has come (आया है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** comes (आती है)\n\n**Grammar Rule:** यदि मुख्य वाक्य (Principal Clause) Future Tense में हो (जैसे: we will discuss), तो समय या शर्त का बोध कराने वाले उपवाक्य (Subordinate Clause) जो When, If, As soon as, Till, Until आदि से शुरू होते हैं, उनमें हमेशा Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'Sita' singular subject है, इसलिए V5 (comes) आएगा।\n\n**Example:**\nWhen Sita comes back, we will discuss the problem. (जब सीता वापस आएगी, हम समस्या पर चर्चा करेंगे।)\n\n**Identification Trick:** वाक्य में दो हिस्से देखें। एक हिस्सा 'when/if' से शुरू हो रहा है और दूसरे हिस्से में 'will/shall' लगा है। 'when/if' वाले हिस्से में हमेशा Simple Present (V1/V5) ही भरें।\n\n**Caution:** हिंदी अनुवाद में दोनों तरफ \"गा/गे/गी\" (आएगी, चर्चा करेंगे) आता है, जिससे छात्र 'will come' लगा देते हैं। यह गलत है। English में Conditional clause में double future का प्रयोग वर्जित है।",
+    "elimination": "**will come (आएगी):** Conditional/Time Clause (When से शुरू होने वाले) में future tense का प्रयोग गलत है।\n\n**came (आई):** यह Simple Past रूप है, जो भूतकाल की घटना के लिए आता है, जबकि बात भविष्य की हो रही है।\n\n**has come (आया है):** यह Present Perfect रूप है। यहाँ भविष्य की शर्त दिखाने के लिए Simple Present की आवश्यकता है, न कि पूर्ण वर्तमान काल की।"
+  },
+  {
+    "q": "[BSEB 2021A] He always _______ in the class.",
+    "options": [
+      "sleeps (सोता है)",
+      "sleeping (सो रहा)",
+      "has slept (सो चुका है)",
+      "slept (सोया)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** sleeps (सोता है)\n\n**Grammar Rule:** वर्तमान की आदत (present habit), नियमित कार्य या बार-बार होने वाले कार्य-व्यापार को व्यक्त करने के लिए Simple Present Tense (V1/V5) का प्रयोग होता है। 'He' एक singular subject है, इसलिए इसके साथ V5 (sleeps) का प्रयोग होगा।\n\n**Example:**\nHe always sleeps in the class. (वह हमेशा वर्ग में सोता है।)\n\n**Identification Trick:** वाक्य में 'always' (हमेशा) शब्द लगा है। 'always', 'usually', 'daily', 'everyday' आदि शब्द Simple Present Tense (V1/V5) के मुख्य सूचक हैं।\n\n**Caution:** ध्यान रखें कि 'always' का प्रयोग सामान्यतः Present Continuous (sleeping) के साथ साधारण अर्थ में नहीं किया जाता।",
+    "elimination": "**sleeping (सो रहा):** बिना helping verb (is/am/are) के V-ing रूप सीधे प्रयुक्त नहीं हो सकता, और आदत के लिए continuous टेंस सही नहीं है।\n\n**has slept (सो चुका है):** यह Present Perfect रूप है। 'always' नियमित आदत दिखाता है, जबकि perfect टेंस काम की पूर्णता को दर्शाता है।\n\n**slept (सोया):** यह Simple Past रूप है। यह भूतकाल की किसी एक घटना को दिखाता है, वर्तमान की नियमित आदत को नहीं।"
+  },
+  {
+    "q": "[BSEB 2021A] I _______ my exercise book.",
+    "options": [
+      "have lost (खो दिया है)",
+      "lost (खोया)",
+      "am losing (खो रहा हूँ)",
+      "lose (खोता हूँ)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have lost (खो दिया है)\n\n**Grammar Rule:** Present Perfect Tense का प्रयोग ऐसे कार्यों के लिए किया जाता है जो भूतकाल में पूरे हुए हों लेकिन उनका प्रभाव वर्तमान समय से जुड़ा हो (Implication of Present Time)। जब वक्ता कहता है कि उसने अपनी अभ्यास पुस्तिका (exercise book) खो दी है, तो इसका अर्थ है कि वह अभी उसके पास नहीं है। इसलिए यहाँ 'have lost' (Present Perfect) सही है।\n\n**Example:**\nI have lost my exercise book. (मैंने अपनी अभ्यास पुस्तिका खो दी है।)\n\n**Identification Trick:** यदि भूतकाल में हुए काम का असर सीधे वर्तमान स्थिति पर पड़ रहा हो (जैसे किताब खोने के कारण अभी किताब का न होना), तो Present Perfect (has/have + V3) का उपयोग करें।\n\n**Caution:** यदि वाक्य में कोई भूतकालिक समय सूचक शब्द (जैसे: yesterday, last night) दिया गया हो, तब Simple Past (lost) आता। चूंकि यहाँ कोई समय सूचक शब्द नहीं है और वर्तमान प्रभाव स्पष्ट है, इसलिए 'have lost' ही सही होगा।",
+    "elimination": "**lost (खोया):** यह Simple Past रूप है। इसका प्रयोग तब उपयुक्त होता जब कोई विशेष भूतकालिक समय (जैसे yesterday) दिया होता।\n\n**am losing (खो रहा हूँ):** यह Present Continuous रूप है। किताब खोने की क्रिया पलक झपकते ही हो जाती है, यह कोई जारी रहने वाली सतत प्रक्रिया नहीं है।\n\n**lose (खोता हूँ):** यह Simple Present रूप है। यह आदत को दर्शाता है, लेकिन किताब खोना कोई नियमित आदत नहीं है।"
+  },
+  {
+    "q": "[BSEB 2020A] Keep quiet, we _______ to the radio.",
+    "options": [
+      "are listening (सुन रहे हैं)",
+      "listen (सुनते हैं)",
+      "listened (सुना)",
+      "will listen (सुनेंगे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** are listening (सुन रहे हैं)\n\n**Grammar Rule:** जब वाक्य की शुरुआत 'Keep quiet' (शांत रहो) या 'Look!' (देखो!) जैसे आदेशात्मक या ध्यानाकर्षक वाक्यों से होती है, तो इसका मतलब है कि कार्य बोलते समय जारी है। बोलते समय जारी रहने वाले कार्य के लिए Present Continuous Tense (is/am/are + V-ing) का प्रयोग होता है। 'We' के साथ 'are listening' का प्रयोग होगा।\n\n**Example:**\nKeep quiet, we are listening to the radio. (शांत रहो, हम रेडियो सुन रहे हैं।)\n\n**Identification Trick:** वाक्य में 'Keep quiet' (शांत रहो) या 'Listen!' जैसे ध्यानाकर्षक निर्देश आने पर आगे वाले वाक्य में हमेशा Present Continuous (is/am/are + V-ing) का प्रयोग करें।\n\n**Caution:** आदत सूचक वाक्यों की तरह यहाँ 'listen' (Simple Present) का प्रयोग न करें, क्योंकि शांत रहने को तभी कहा जा रहा है जब वर्तमान क्षण में रेडियो सुनने का काम चल रहा है।",
+    "elimination": "**listen (सुनते हैं):** यह Simple Present रूप है, जो सामान्य आदत दिखाता है। लेकिन यहाँ शांत रहने की बात अभी के काम के लिए की जा रही है।\n\n**listened (सुना):** यह Simple Past रूप है। शांत रहने की बात भूतकाल के कार्य के लिए नहीं की जाती।\n\n**will listen (सुनेंगे):** यह Simple Future रूप है। भविष्य में सुनने के लिए अभी शांत रहने का निर्देश तर्कसंगत नहीं है।"
+  },
+  {
+    "q": "[BSEB 2018] Look! The sun _______ .",
+    "options": [
+      "is rising (उग रहा है)",
+      "rises (उगता है)",
+      "rose (उगा)",
+      "will rise (उगेगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** is rising (उग रहा है)\n\n**Grammar Rule:** 'Look!' (देखो!) जैसे विस्मयादिबोधक या ध्यान खींचने वाले शब्दों के बाद आने वाला कार्य आम तौर पर वर्तमान में बोलते समय जारी रहता है (action going on at the time of speaking)। इसके लिए Present Continuous Tense (is/am/are + V-ing) का प्रयोग किया जाता है। 'The sun' singular है, इसलिए 'is rising' आएगा।\n\n**Example:**\nLook! The sun is rising. (देखो! सूरज उग रहा है।)\n\n**Identification Trick:** वाक्य के प्रारंभ में 'Look!' (देखो!) और विस्मयादिबोधक चिन्ह (!) लगा हो, तो यह इस बात का स्पष्ट संकेत है कि काम अभी चल रहा है। अतः Present Continuous चुनें।\n\n**Caution:** यद्यपि 'सूरज पूरब में उगता है' (The sun rises in the east) एक सार्वभौमिक सत्य है और वहाँ Simple Present आता है, लेकिन यहाँ 'Look!' लगने के कारण वर्तमान में हो रही तात्कालिक क्रिया (continuous action) को दिखाया जा रहा है।",
+    "elimination": "**rises (उगता है):** यह Simple Present रूप है। यद्यपि सूरज का उगना नियम है, परंतु 'Look!' लगाने पर हम उस विशेष क्षण की क्रिया देख रहे हैं, अतः कंटीन्यूअस सही है।\n\n**rose (उगा):** यह Simple Past रूप है। 'देखो!' कहकर भूतकाल की क्रिया की ओर ध्यान नहीं खींचा जाता।\n\n**will rise (उगेगा):** यह Simple Future रूप है। जो काम अभी भविष्य में होगा, उसे अभी 'देखो!' कहकर नहीं दर्शाया जा सकता।"
+  },
+  {
+    "q": "[BSEB 2022A] If you try hard, you _______ success.",
+    "options": [
+      "will get (पाओगे)",
+      "got (पाया)",
+      "get (पाते हो)",
+      "are getting (पा रहे हो)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** will get (पाओगे)\n\n**Grammar Rule:** conditional sentence (शर्त सूचक वाक्य) में यदि शर्त वाला हिस्सा (if clause) Simple Present Tense (if you try) में हो, तो परिणाम वाला मुख्य हिस्सा (main clause) हमेशा Simple Future Tense (Subject + shall/will + V1) में होता है। यहाँ 'you' के साथ 'will get' का प्रयोग होगा।\n\n**Example:**\nIf you try hard, you will get success. (यदि तुम कठिन प्रयास करोगे, तो तुम्हें सफलता मिलेगी।)\n\n**Identification Trick:** वाक्य में 'if' के साथ V1/V5 (try) दिया गया हो, तो दूसरे खाली स्थान में 'will/shall + V1' भरें।\n\n**Caution:** ध्यान रखें कि परीक्षा में 'if you will try, you will get success' लिखकर त्रुटि दी जाती है, जो कि गलत है। 'if' वाले उपवाक्य में कभी भी 'will' नहीं आता।",
+    "elimination": "**got (पाया):** यह Simple Past रूप है। वर्तमान काल की शर्त का परिणाम भूतकाल में नहीं हो सकता।\n\n**get (पाते हो):** यह Simple Present रूप है। साधारणतः शर्त का परिणाम भविष्य में होने के कारण यहाँ Simple Future का प्रयोग उत्तम माना जाता है।\n\n**are getting (पा रहे हो):** यह Present Continuous रूप है। शर्त का परिणाम वर्तमान में जारी क्रिया के रूप में नहीं, बल्कि भविष्य की प्राप्ति के रूप में दिखाया जाता है।"
+  },
+  {
+    "q": "He _______ to school everyday.",
+    "options": [
+      "goes (जाता है)",
+      "is going (जा रहा है)",
+      "went (गया)",
+      "has gone (जा चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** goes (जाता है)\n\n**Grammar Rule:** नियमित कार्य (regular activity) या आदत को व्यक्त करने के लिए Simple Present Tense (Sub + V1/V5) का प्रयोग किया जाता है। 'He' singular subject है, इसलिए V5 (goes) का प्रयोग होगा।\n\n**Example:**\nHe goes to school everyday. (वह प्रतिदिन स्कूल जाता है।)\n\n**Identification Trick:** वाक्य में 'everyday' (प्रतिदिन) शब्द का प्रयोग हुआ है, जो आदत या नियमितता दर्शाता है। यह Simple Present का सूचक है।\n\n**Caution:** 'everyday' शब्द होने पर 'is going' का प्रयोग सामान्यतः नहीं किया जाता क्योंकि यह तात्कालिक क्रिया नहीं बल्कि आदत है।",
+    "elimination": "**is going (जा रहा है):** यह Present Continuous रूप है, जो वर्तमान के अस्थायी कार्य के लिए आता है, दैनिक आदत के लिए नहीं।\n\n**went (गया):** यह Simple Past रूप है, जो अतीत के समाप्त हो चुके कार्य के लिए आता है, नियमित आदत के लिए नहीं।\n\n**has gone (जा चुका है):** यह Present Perfect रूप है, जो किसी कार्य की पूर्णता को दर्शाता है, निरंतर नियमित आदत को नहीं।"
+  },
+  {
+    "q": "He usually _______ in his bath.",
+    "options": [
+      "sings (गाता है)",
+      "sang (गाया)",
+      "is singing (गा रहा है)",
+      "has sung (गा चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** sings (गाता है)\n\n**Grammar Rule:** 'Usually' (आमतौर पर) एक आदत सूचक क्रियाविशेषण (adverb of habit) है। इसके साथ हमेशा Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'He' के साथ V5 (sings) सही है।\n\n**Example:**\nHe usually sings in his bath. (वह आमतौर पर स्नान करते समय गाता है।)\n\n**Identification Trick:** वाक्य में 'usually' (आमतौर पर) शब्द को देखें, यह सीधे Simple Present Tense की पहचान कराता है।\n\n**Caution:** 'usually' लगे होने पर वाक्य में 'is singing' (Present Continuous) लगाना गलत माना जाता है।",
+    "elimination": "**sang (गाया):** यह Simple Past रूप है। 'usually' वर्तमान की सामान्य आदत को दर्शाता है, अतीत की घटना को नहीं।\n\n**is singing (गा रहा है):** यह Present Continuous रूप है। यह वर्तमान में जारी अस्थायी क्रिया को दिखाता है, स्वभाव या आदत को नहीं।\n\n**has sung (गा चुका है):** यह Present Perfect रूप है, जो काम के पूरे होने को दर्शाता है, आदत को नहीं।"
+  },
+  {
+    "q": "He _______ a poem now.",
+    "options": [
+      "is reading (पढ़ रहा है)",
+      "reads (पढ़ता है)",
+      "read (पड़ा)",
+      "has read (पढ़ चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** is reading (पढ़ रहा है)\n\n**Grammar Rule:** जब कोई कार्य बोलते समय जारी हो (action going on at the time of speaking), तो उसके लिए Present Continuous Tense (is/am/are + V-ing) का प्रयोग किया जाता है। 'now' (अब) वर्तमान समय की निरंतरता दिखाता है।\n\n**Example:**\nHe is reading a poem now. (वह अब एक कविता पढ़ रहा है।)\n\n**Identification Trick:** वाक्य में 'now' (अब) या 'at present' शब्द का प्रयोग हुआ हो, तो यह Present Continuous Tense का पक्का ट्रिगर है।\n\n**Caution:** 'now' के रहते Simple Present (reads) का प्रयोग न करें, क्योंकि 'now' अभी चल रहे काम को दर्शाता है।",
+    "elimination": "**reads (पढ़ता है):** यह Simple Present रूप है, जो आदत दिखाता है। 'now' अभी होने वाले काम को दिखाता है, अतः यह अनुपयुक्त है।\n\n**read (पड़ा):** यह Past रूप है। 'now' वर्तमान को दर्शाता है, इसलिए भूतकाल की क्रिया गलत है।\n\n**has read (पढ़ चुका है):** यह Present Perfect रूप है। 'now' सतत वर्तमान की क्रिया को दर्शाता है, न कि पूर्ण हो चुकी क्रिया को।"
+  },
+  {
+    "q": "The baby _______ because it is hungry now.",
+    "options": [
+      "is crying (रो रहा है)",
+      "cries (रोता है)",
+      "cried (रोया)",
+      "has cried (रोया है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** is crying (रो रहा है)\n\n**Grammar Rule:** वर्तमान क्षण में बोलते समय जारी रहने वाले कार्य के लिए Present Continuous Tense का प्रयोग होता है। 'because it is hungry now' (क्योंकि वह अब भूखा है) यह दर्शाता है कि रोने की क्रिया अभी चल रही है।\n\n**Example:**\nThe baby is crying because it is hungry now. (बच्चा रो रहा है क्योंकि वह अभी भूखा है।)\n\n**Identification Trick:** वाक्य के दूसरे हिस्से में 'is hungry now' लगा है, जो वर्तमान की तात्कालिक स्थिति (now) को दिखाता है, अतः रोने का काम भी अभी जारी (continuous) है।\n\n**Caution:** अक्सर छात्र सामान्य आदत मानकर 'cries' लगा देते हैं, लेकिन 'now' शब्द स्पष्ट करता है कि क्रिया अभी जारी है।",
+    "elimination": "**cries (रोता है):** यह Simple Present रूप है। बच्चा रोज़ आदत के अनुसार नहीं रोता, बल्कि अभी भूखा होने के कारण रो रहा है।\n\n**cried (रोया):** यह Simple Past रूप है। चूंकि वह अभी (now) भूखा है, इसलिए रोने का काम भी अभी वर्तमान में हो रहा है।\n\n**has cried (रोया है):** यह Present Perfect रूप है, जो कार्य की पूर्णता दिखाता है, जबकि बच्चा अभी भी रो रहा है।"
+  },
+  {
+    "q": "He never _______ a lie.",
+    "options": [
+      "tells (बोलता है)",
+      "is telling (बोल रहा है)",
+      "told (बोला)",
+      "has told (बोल चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** tells (बोलता है)\n\n**Grammar Rule:** 'Never' (कभी नहीं) आदत या स्थायी स्वभाव को दर्शाता है। स्थायी स्वभाव या आदत के लिए Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'He' singular subject है, इसलिए इसके साथ V5 (tells) आएगा।\n\n**Example:**\nHe never tells a lie. (वह कभी झूठ नहीं बोलता है।)\n\n**Identification Trick:** वाक्य में 'never' (कभी नहीं) आया है। 'never', 'always' आदि आदत दिखाने वाले शब्दों के साथ हमेशा Simple Present का प्रयोग करें।\n\n**Caution:** ध्यान रखें कि 'never tell a lie' एक कहावत या आदत है। इसमें 'never is telling' जैसी बनावट व्याकरण के अनुसार बिल्कुल गलत है।",
+    "elimination": "**is telling (बोल रहा है):** Continuous रूप का प्रयोग 'never' के साथ आदत बताने के लिए नहीं किया जाता।\n\n**told (बोला):** यह Simple Past रूप है। यहाँ किसी एक भूतकाल की घटना की नहीं, बल्कि जीवन भर की आदत की बात हो रही है।\n\n**has told (बोल चुका है):** यह Present Perfect रूप है। यह क्रिया की पूर्णता दिखाता है, स्वभावगत सत्य को नहीं।"
+  },
+  {
+    "q": "He _______ in the field at the moment.",
+    "options": [
+      "is playing (खेल रहा है)",
+      "plays (खेलता है)",
+      "played (खेला)",
+      "has played (खेल चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** is playing (खेल रहा है)\n\n**Grammar Rule:** 'At the moment' (इस समय / इस क्षण) यह दर्शाता है कि कार्य बोलते समय जारी है। इस प्रकार के तात्कालिक कार्य के लिए Present Continuous Tense (is/am/are + V-ing) का प्रयोग किया जाता है।\n\n**Example:**\nHe is playing in the field at the moment. (वह इस समय मैदान में खेल रहा है।)\n\n**Identification Trick:** वाक्य के अंत में 'at the moment' (इस क्षण) लगा हो, तो बिना सोचे Present Continuous Tense का चयन करें।\n\n**Caution:** 'at the moment' और 'everyday' में अंतर समझें। 'everyday' होने पर Simple Present आता है, जबकि 'at the moment' होने पर Present Continuous आता है।",
+    "elimination": "**plays (खेलता है):** यह Simple Present रूप है। यह आदत को दर्शाता है, जबकि 'at the moment' वर्तमान समय की सतत क्रिया को इंगित करता है।\n\n**played (खेला):** यह Simple Past रूप है। यह भूतकाल के कार्य को दिखाता है, वर्तमान के तात्कालिक क्षण को नहीं।\n\n**has played (खेल चुका है):** यह Present Perfect रूप है, जो कार्य समाप्ति दिखाता है, न कि खेल जारी होना।"
+  },
+  {
+    "q": "The Prime Minister _______ here tomorrow.",
+    "options": [
+      "arrives (आते हैं)",
+      "arrived (आए)",
+      "is arriving (आ रहे हैं)",
+      "will arrive (आएँगे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** arrives (आते हैं)\n\n**Grammar Rule:** भविष्य में होने वाले किसी पूर्व-निर्धारित कार्यक्रम, सरकारी निर्णय या आधिकारिक योजना (official plan/fixed timetable) को दर्शाने के लिए सामान्यतः Simple Present Tense (V1/V5) का प्रयोग किया जाता है, भले ही कार्य भविष्य का हो। 'The Prime Minister' एक singular official subject है, इसलिए V5 (arrives) उपयुक्त है।\n\n**Example:**\nThe Prime Minister arrives here tomorrow. (प्रधानमंत्री कल यहाँ आएँगे।)\n\n**Identification Trick:** जब वाक्य का कर्ता कोई महत्वपूर्ण पद (जैसे PM, CM, President) हो और भविष्य का समय (tomorrow, next week) दिया हो, तो यह आधिकारिक पूर्व-निर्धारित योजना होती है, जिसमें Simple Present (V1/V5) लगाना सबसे मानक माना जाता है।\n\n**Caution:** यद्यपि 'will arrive' भी भविष्य दिखाता है, लेकिन परीक्षाओं में पूर्व-निर्धारित सरकारी दौरों के लिए Simple Present (arrives) को ही सर्वोत्तम विकल्प माना जाता है।",
+    "elimination": "**arrived (आए):** यह Simple Past रूप है। 'tomorrow' (कल) भविष्य को दिखाता है, अतः भूतकाल का प्रयोग सर्वथा अनुचित है।\n\n**is arriving (आ रहे हैं):** Present Continuous भी भविष्य की योजना दिखाता है, लेकिन आधिकारिक निश्चित कार्यक्रम के लिए Simple Present अधिक उपयुक्त होता है।\n\n**will arrive (आएँगे):** यह साधारण भविष्य है, पर आधिकारिक फिक्स्ड प्रोग्राम में Simple Present को प्राथमिकता दी जाती है।"
+  },
+  {
+    "q": "He _______ in the office for the last ten years.",
+    "options": [
+      "has been working (काम कर रहा है)",
+      "is working (काम कर रहा है)",
+      "worked (काम किया)",
+      "works (काम करता है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has been working (काम कर रहा है)\n\n**Grammar Rule:** जब कोई कार्य भूतकाल में शुरू होकर अभी भी जारी हो और उसके साथ 'for' या 'since' के साथ समय अवधि दी गई हो (जैसे: for the last ten years), तो Present Perfect Continuous Tense (has/have been + V-ing) का प्रयोग किया जाता है। 'He' singular है, इसलिए 'has been working' आएगा।\n\n**Example:**\nHe has been working in the office for the last ten years. (वह पिछले दस वर्षों से कार्यालय में काम कर रहा है।)\n\n**Identification Trick:** वाक्य में 'for the last ten years' (पिछले दस वर्षों से) समय सूचक वाक्यांश है, जो परफेक्ट कंटीन्यूअस टेंस की पहचान कराता है।\n\n**Caution:** हिंदी में अनुवाद \"काम कर रहा है\" होने पर छात्र 'is working' (Present Continuous) चुन लेते हैं। लेकिन यदि वाक्य में 'since/for' के साथ समय लगा हो, तो 'is/am/are' नहीं बल्कि 'has/have been' का ही प्रयोग करें।",
+    "elimination": "**is working (काम कर रहा है):** यह Present Continuous रूप है। 'for' + समय के साथ continuous tense का प्रयोग अशुद्ध माना जाता है।\n\n**worked (काम किया):** यह Simple Past रूप है। यह अतीत में कार्य की समाप्ति को दिखाता है, जबकि काम अभी भी जारी है।\n\n**works (काम करता है):** यह Simple Present रूप है। यह दैनिक आदत दिखाता है, न कि भूतकाल से लगातार चले आ रहे कार्य को।"
+  },
+  {
+    "q": "It _______ for two hours.",
+    "options": [
+      "has been raining (वर्षा हो रही है)",
+      "is raining (वर्षा हो रही है)",
+      "rained (वर्षा हुई)",
+      "rains (वर्षा होती है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has been raining (वर्षा हो रही है)\n\n**Grammar Rule:** 'for two hours' (दो घंटे से) एक समय अवधि (period of time) है। भूतकाल से शुरू होकर वर्तमान में भी जारी रहने वाले कार्य के लिए Present Perfect Continuous Tense का प्रयोग होता है। 'It' के साथ 'has been raining' का प्रयोग होगा।\n\n**Example:**\nIt has been raining for two hours. (दो घंटे से बारिश हो रही है।)\n\n**Identification Trick:** 'for two hours' (समय की अवधि) को देखें। 'since/for + time' की उपस्थिति परफेक्ट कंटीन्यूअस टेंस का अचूक सूचक है।\n\n**Caution:** याद रखें कि 'बारिश हो रही है' का अनुवाद 'It is raining' होता है, लेकिन जब 'दो घंटे से' जुड़ जाता है, तो यह 'It has been raining' हो जाता है।",
+    "elimination": "**is raining (वर्षा हो रही है):** 'for two hours' होने के कारण सामान्य continuous tense (is raining) का प्रयोग व्याकरण के अनुसार गलत है।\n\n**rained (वर्षा हुई):** यह Simple Past रूप है। यह केवल भूतकाल के समाप्त कार्य को दिखाता है।\n\n**rains (वर्षा होती है):** यह Simple Present रूप है। यह आदत या ऋतु सूचक नियमित सत्य को दिखाता है, न कि किसी विशेष लगातार चल रही क्रिया को।"
+  },
+  {
+    "q": "I _______ him for ten years.",
+    "options": [
+      "have known (जानता हूँ)",
+      "have been knowing (जान रहा हूँ)",
+      "know (जानता हूँ)",
+      "am knowing (जान रहा हूँ)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have known (जानता हूँ)\n\n**Grammar Rule:** 'Know' (जानना) एक stative verb (अवस्था सूचक क्रिया) है। इन क्रियाओं का प्रयोग Continuous या Perfect Continuous टेंस में नहीं किया जाता। अतः 'for ten years' होने पर भी हम 'have been knowing' न लिखकर Present Perfect Tense (have + V3 = have known) का प्रयोग करते हैं।\n\n**Example:**\nI have known him for ten years. (मैं उसे दस वर्षों से जानता हूँ।)\n\n**Identification Trick:** वाक्य में 'for ten years' समय लगा है, लेकिन क्रिया 'know' है। चूंकि 'know' में -ing नहीं लग सकता, इसलिए इसे परफेक्ट कंटीन्यूअस के बजाय प्रेजेंट परफेक्ट (have known) में रखें।\n\n**Caution:** 'I have been knowing' लिखना बोर्ड परीक्षाओं में दी जाने वाली एक बहुत आम और गंभीर त्रुटि है। हमेशा 'I have known' का ही प्रयोग करें।",
+    "elimination": "**have been knowing (जान रहा हूँ):** 'know' एक stative verb है, इसलिए इसका continuous/perfect continuous रूप में प्रयोग पूर्णतः अमान्य है।\n\n**know (जानता हूँ):** यह Simple Present रूप है। 'for ten years' की उपस्थिति के कारण यहाँ सामान्य वर्तमान काल अनुपयुक्त है।\n\n**am knowing (जान रहा हूँ):** 'know' के stative स्वभाव के कारण continuous टेंस में 'am knowing' का प्रयोग व्याकरण विरुद्ध है।"
+  },
+  {
+    "q": "They _______ out an hour ago.",
+    "options": [
+      "went (गए)",
+      "have gone (गए हैं)",
+      "go (जाते हैं)",
+      "are going (जा रहे हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** went (गए)\n\n**Grammar Rule:** वाक्य में जब 'ago' (पहले) जैसा भूतकाल सूचक शब्द आता है, तो वह निश्चित रूप से Simple Past Tense (Subject + V2) को दर्शाता है। 'went' क्रिया 'go' का V2 रूप है।\n\n**Example:**\nThey went out an hour ago. (वे एक घंटे पहले बाहर गए।)\n\n**Identification Trick:** वाक्य के अंत में 'ago' (जैसे an hour ago, two days ago) देखते ही समझ जाएं कि यह Simple Past (V2) का वाक्य है।\n\n**Caution:** 'ago' शब्द वाले वाक्यों में कभी भी Present Perfect Tense (have gone) का प्रयोग न करें। 'ago' भूतकाल का सूचक है, वर्तमान का नहीं।",
+    "elimination": "**have gone (गए हैं):** यह Present Perfect रूप है। 'ago' भूतकाल का सूचक है, इसलिए प्रेजेंट परफेक्ट का प्रयोग यहाँ सर्वथा अशुद्ध है।\n\n**go (जाते हैं):** यह Simple Present (V1) रूप है। यह दैनिक आदत दिखाता है, एक घंटे पहले की घटना को नहीं।\n\n**are going (जा रहे हैं):** यह Present Continuous रूप है। यह वर्तमान में जारी क्रिया के लिए आता है, अतीत की क्रिया के लिए नहीं।"
+  },
+  {
+    "q": "We _______ a movie last night.",
+    "options": [
+      "saw (देखा)",
+      "see (देखते हैं)",
+      "have seen (देखा है)",
+      "will see (देखेंगे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** saw (देखा)\n\n**Grammar Rule:** 'last night' (पिछली रात) बीते हुए समय (past time) को इंगित करता है। भूतकाल के निश्चित समय पर हुए कार्य को बताने के लिए Simple Past Tense (V2) का प्रयोग होता है। 'saw' क्रिया 'see' का V2 रूप है।\n\n**Example:**\nWe saw a movie last night. (हमने कल रात एक फिल्म देखी।)\n\n**Identification Trick:** वाक्य में 'last night', 'last week', 'last year' जैसे 'last' से जुड़े शब्द Simple Past Tense (V2) के पक्के पहचान चिन्ह हैं।\n\n**Caution:** ध्यान रहे कि 'last night' के साथ 'have seen' (Present Perfect) का प्रयोग करना व्याकरण की दृष्टि से पूर्णतः गलत है।",
+    "elimination": "**see (देखते हैं):** यह V1 (Simple Present) रूप है। यह वर्तमान की आदत को दिखाता है, बीती रात की घटना को नहीं।\n\n**have seen (देखा है):** यह Present Perfect रूप है। निश्चित भूतकाल के समय 'last night' के साथ Present Perfect का प्रयोग अमान्य है।\n\n**will see (देखेंगे):** यह Simple Future रूप है, जो भविष्य के लिए आता है, पिछली रात के लिए नहीं।"
+  },
+  {
+    "q": "I _______ Ram tonight.",
+    "options": [
+      "am meeting (मिल रहा हूँ)",
+      "meet (मिलता हूँ)",
+      "met (मिला)",
+      "will meet (मिलूँगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** am meeting (मिल रहा हूँ)\n\n**Grammar Rule:** निकट भविष्य (near future) में होने वाली किसी व्यक्तिगत पूर्व-निर्धारित योजना या व्यवस्था (personal plan/arrangement) को दर्शाने के लिए Present Continuous Tense (is/am/are + V-ing) का प्रयोग किया जाता है। 'tonight' (आज रात) यहाँ निकट भविष्य का बोध करा रहा है।\n\n**Example:**\nI am meeting Ram tonight. (मैं आज रात राम से मिल रहा हूँ।)\n\n**Identification Trick:** जब वाक्य में 'tonight', 'tomorrow' के साथ व्यक्तिगत कार्यक्रम या मिलने-जुलने की योजना हो, तो Present Continuous (am/is/are + V-ing) को सबसे उपयुक्त माना जाता है।\n\n**Caution:** हालांकि सामान्य भविष्य बताने के लिए 'will meet' का प्रयोग किया जा सकता है, लेकिन यदि व्यक्तिगत कार्यक्रम निश्चित हो चुका हो, तो Present Continuous (am meeting) सर्वोत्तम व्याकरणिक विकल्प है।",
+    "elimination": "**meet (मिलता हूँ):** यह Simple Present रूप है, जो नियमित आदत दिखाता है। हर रात राम से मिलना आदत नहीं बल्कि आज रात की निश्चित योजना है।\n\n**met (मिला):** यह Simple Past (V2) रूप है। 'tonight' (आज रात) आने वाले समय को दिखा रहा है, भूतकाल को नहीं।\n\n**will meet (मिलूँगा):** यह सामान्य भविष्य को दर्शाता है, लेकिन पहले से तय व्यक्तिगत कार्यक्रम के लिए Present Continuous को प्राथमिकता दी जाती है।"
+  },
+  {
+    "q": "My father _______ yesterday.",
+    "options": [
+      "came (आए)",
+      "has come (आए हैं)",
+      "comes (आते हैं)",
+      "will come (आएँगे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** came (आए)\n\n**Grammar Rule:** 'Yesterday' (कल - बीता हुआ) भूतकाल के एक निश्चित बिंदु को दर्शाता है। निश्चित भूतकालिक समय के लिए हमेशा Simple Past Tense (Subject + V2) का प्रयोग किया जाता है। 'came' क्रिया 'come' का V2 रूप है।\n\n**Example:**\nMy father came yesterday. (मेरे पिताजी कल आए।)\n\n**Identification Trick:** वाक्य में 'yesterday' शब्द का दिखना यह स्पष्ट संकेत देता है कि क्रिया का दूसरा रूप (V2) ही सही उत्तर होगा।\n\n**Caution:** बोर्ड परीक्षाओं में 'has come yesterday' लिखकर भ्रमित किया जाता है। याद रखें, 'yesterday' के साथ कभी भी 'has/have + V3' नहीं आ सकता।",
+    "elimination": "**has come (आए हैं):** यह Present Perfect रूप है। 'yesterday' भूतकाल का निश्चित समय है, जिसके साथ Present Perfect का प्रयोग व्याकरण के अनुसार वर्जित है।\n\n**comes (आते हैं):** यह Simple Present रूप है, जो वर्तमान की आदत को दिखाता है, कल हुई घटना को नहीं।\n\n**will come (आएँगे):** यह Simple Future रूप है, जो भविष्य के लिए आता है, बीते हुए कल के लिए नहीं।"
+  },
+  {
+    "q": "I shall teach him if he _______ .",
+    "options": [
+      "comes (आएगा)",
+      "will come (आएगा)",
+      "came (आया)",
+      "has come (आया है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** comes (आएगा)\n\n**Grammar Rule:** यदि मुख्य वाक्य (Principal Clause) Future Tense में हो (जैसे: I shall teach him), तो 'if' से शुरू होने वाले शर्त सूचक उपवाक्य (Conditional Clause) में हमेशा Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'he' singular subject है, इसलिए V5 (comes) आएगा।\n\n**Example:**\nI shall teach him if he comes. (मैं उसे पढ़ाऊंगा यदि वह आएगा।)\n\n**Identification Trick:** वाक्य के एक हिस्से में 'shall teach' (Future) है और दूसरा हिस्सा 'if' से जुड़ा है। 'if' वाले भाग में हमेशा Simple Present (V1/V5) ही भरा जाएगा।\n\n**Caution:** हिंदी अनुवाद में \"यदि वह आएगा (will come)\" प्रतीत होता है, लेकिन अंग्रेजी व्याकरण में conditional clause में 'will/shall' का प्रयोग गलत होता है।",
+    "elimination": "**will come (आएगा):** 'if' वाले conditional clause में 'will' का प्रयोग व्याकरण के अनुसार गलत (double future) माना जाता है।\n\n**came (आया):** यह Simple Past रूप है। वर्तमान काल की शर्त के लिए भूतकाल का प्रयोग अनुपयुक्त है।\n\n**has come (आया है):** यह Present Perfect रूप है। यहाँ सामान्य वर्तमान काल (Simple Present) की आवश्यकता है, न कि पूर्ण वर्तमान काल की।"
+  },
+  {
+    "q": "The patient had died before the doctor _______ .",
+    "options": [
+      "came (आया)",
+      "comes (आता है)",
+      "had come (आया था)",
+      "will come (आएगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** came (आया)\n\n**Grammar Rule:** यदि भूतकाल में दो कार्य हुए हों—एक पहले और एक बाद में—तो पहले समाप्त होने वाले कार्य के लिए Past Perfect Tense (had + V3) और बाद में समाप्त होने वाले कार्य के लिए Simple Past Tense (V2) का प्रयोग होता है। 'डॉक्टर का आना' बाद में हुआ, इसलिए यहाँ Simple Past (came) आएगा।\n\n**Example:**\nThe patient had died before the doctor came. (डॉक्टर के आने से पहले रोगी मर चुका था।)\n\n**Identification Trick:** वाक्य में 'before' लगा है। 'before' के पहले 'had + V3' (had died) है, तो 'before' के बाद हमेशा V2 (came) आएगा।\n\n**Caution:** ध्यान रखें कि 'doctor had come' न कर दें, क्योंकि डॉक्टर बाद में आया था, इसलिए बाद वाले काम के लिए केवल V2 (came) ही आएगा।",
+    "elimination": "**comes (आता है):** यह Simple Present रूप है। पूरा वाक्य भूतकाल (had died) में है, इसलिए वर्तमान रूप गलत है।\n\n**had come (आया था):** दोनों तरफ Past Perfect का प्रयोग गलत है। जो काम बाद में हुआ (डॉक्टर का आना), उसमें केवल Simple Past (V2) आता है।\n\n**will come (आएगा):** यह Simple Future रूप है। भूतकाल की घटना के साथ भविष्य काल का प्रयोग पूर्णतः असंगत है।"
+  },
+  {
+    "q": "When I reached the station, the train _______ left.",
+    "options": [
+      "had (चुकी थी)",
+      "has (चुकी है)",
+      "was (थी)",
+      "did (किया)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** had (चुकी थी)\n\n**Grammar Rule:** जब भूतकाल में दो कार्य हुए हों, तो पहले समाप्त होने वाले कार्य को Past Perfect Tense (Subject + had + V3) में रखा जाता है। स्टेशन पहुँचने से पहले ही ट्रेन खुल चुकी थी, इसलिए पहले वाले कार्य 'train left' के लिए 'had left' का प्रयोग होगा।\n\n**Example:**\nWhen I reached the station, the train had left. (जब मैं स्टेशन पहुँचा, ट्रेन खुल चुकी थी।)\n\n**Identification Trick:** वाक्य के एक हिस्से में 'reached' (V2) है और दूसरे हिस्से में 'left' (V3) खाली स्थान के साथ है। अतीत के पहले हुए कार्य को दर्शाने के लिए खाली स्थान में 'had' भरें।\n\n**Caution:** ध्यान रखें कि यहाँ 'has' (Present Perfect) नहीं आ सकता क्योंकि पूरा संदर्भ भूतकाल (reached) का है।",
+    "elimination": "**has (चुकी है):** यह Present Perfect का सहायक है। वाक्य की शुरुआत 'reached' (Simple Past) से हुई है, इसलिए वर्तमान सहायक 'has' गलत है।\n\n**was (थी):** 'was' के बाद क्रिया का तीसरा रूप 'left' आने पर वाक्य passive voice बन जाएगा, जिसका अर्थ होगा 'ट्रेन को छोड़ा गया था', जो यहाँ अर्थहीन है।\n\n**did (किया):** 'did' का प्रयोग साधारणतः नकारात्मक या प्रश्नवाचक वाक्यों में होता है और इसके साथ V1 आता है, V3 (left) नहीं।"
+  },
+  {
+    "q": "I saw him when I _______ for a bus.",
+    "options": [
+      "was waiting (प्रतीक्षा कर रहा था)",
+      "waited (प्रतीक्षा की)",
+      "wait (प्रतीक्षा करता हूँ)",
+      "am waiting (प्रतीक्षा कर रहा हूँ)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** was waiting (प्रतीक्षा कर रहा था)\n\n**Grammar Rule:** भूतकाल में जब कोई एक बड़ा कार्य पहले से जारी हो (ongoing action) और उसी बीच कोई दूसरा छोटा कार्य घटित हो जाए (interrupting action), तो जारी रहने वाले कार्य के लिए Past Continuous Tense (was/were + V-ing) का प्रयोग किया जाता है। बस की प्रतीक्षा करने का काम जारी था (was waiting), और उसी बीच उसे देखने का काम (saw) हुआ।\n\n**Example:**\nI saw him when I was waiting for a bus. (मैंने उसे देखा जब मैं बस की प्रतीक्षा कर रहा था।)\n\n**Identification Trick:** वाक्य में 'when' या 'while' के साथ एक सतत कार्य का बोध हो रहा है। 'saw' (Simple Past) हो चुका है, तो दूसरे हिस्से में जारी कार्य दिखाने के लिए Past Continuous (was waiting) चुनें।\n\n**Caution:** ध्यान रखें कि यहाँ 'waited' (Simple Past) नहीं आएगा, क्योंकि देखना प्रतीक्षा करने की प्रक्रिया के दौरान हुआ था।",
+    "elimination": "**waited (प्रतीक्षा की):** यह Simple Past रूप है। यह एक बिंदुवत कार्य को दिखाता है, जबकि बस का इंतज़ार करना एक लंबी सतत प्रक्रिया थी जिसके बीच में देखने का काम हुआ।\n\n**wait (प्रतीक्षा करता हूँ):** यह Simple Present रूप है। भूतकाल की घटना (saw) के साथ वर्तमान काल की क्रिया असंगत है।\n\n**am waiting (प्रतीक्षा कर रहा हूँ):** यह Present Continuous रूप है। अतीत में देखने की घटना के समय हो रहे कार्य के लिए वर्तमान कंटीन्यूअस गलत है।"
+  },
+  {
+    "q": "He was shot dead when he _______ .",
+    "options": [
+      "was sleeping (सो रहा था)",
+      "slept (सोया)",
+      "sleeps (सोता है)",
+      "has slept (सो चुका है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** was sleeping (सो रहा था)\n\n**Grammar Rule:** जब भूतकाल में कोई कार्य पहले से लगातार चल रहा हो (was sleeping) और उसी बीच कोई दूसरी घटना अचानक घटित हो जाए (was shot dead), तो जारी कार्य को Past Continuous Tense (was/were + V-ing) में रखा जाता है।\n\n**Example:**\nHe was shot dead when he was sleeping. (वह जब सो रहा था, तब उसे गोली मार दी गई।)\n\n**Identification Trick:** वाक्य का पहला भाग 'was shot dead' (Simple Past Passive) में है, और 'when' के बाद वह क्रिया बतानी है जो उस समय जारी थी (सोने की क्रिया)। अतः Past Continuous (was sleeping) सही है।\n\n**Caution:** यहाँ 'slept' (Simple Past) लगाने से ऐसा अर्थ निकलेगा कि सोने और गोली मारने का काम एक ही क्षण में हुआ, जो कि तार्किक रूप से गलत है। सोने का काम पहले से चल रहा था।",
+    "elimination": "**slept (सोया):** यह Simple Past रूप है। यह निरंतरता नहीं दिखाता, जबकि गोली मारने के समय सोने का काम जारी था।\n\n**sleeps (सोता है):** यह Simple Present रूप है, जो वर्तमान आदत दिखाता है। भूतकाल के वाक्य में यह पूरी तरह अनुपयुक्त है।\n\n**has slept (सो चुका है):** यह Present Perfect रूप है, जो वर्तमान समय से जुड़ाव दिखाता है, भूतकाल की घटना से नहीं।"
+  },
+  {
+    "q": "John speaks as if he _______ my boss.",
+    "options": [
+      "were (होता)",
+      "is (है)",
+      "was (था)",
+      "has been (रहा है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** were (होता)\n\n**Grammar Rule:** 'As if' (मानो की) या 'As though' के बाद आने वाले उपवाक्य में जब काल्पनिक या अवास्तविक स्थिति (unreal past/hypothetical condition) का बोध कराना हो, तो कर्ता (subject) चाहे एकवचन (singular) हो या बहुवचन (plural), उसके साथ हमेशा **'were'** का प्रयोग किया जाता है। 'John' singular होने पर भी 'were' का ही प्रयोग होगा।\n\n**Example:**\nJohn speaks as if he were my boss. (जॉन ऐसे बोलता है मानो वह मेरा बॉस हो।)\n\n**Identification Trick:** वाक्य में 'as if' (मानो की) शब्द देखते ही समझ जाएं कि यह एक काल्पनिक स्थिति है और कर्ता के बाद हमेशा 'were' चुनें।\n\n**Caution:** सामान्यतः singular subject (John) के साथ 'was' या 'is' आता है, लेकिन 'as if' के बाद यह नियम बदल जाता है और केवल 'were' ही मान्य होता है। 'was' का प्रयोग यहाँ अशुद्ध है।",
+    "elimination": "**is (है):** काल्पनिक वाक्य संरचना में 'as if' के बाद वर्तमान सहायक 'is' का प्रयोग वर्जित है।\n\n**was (था):** यद्यपि John एकवचन है, लेकिन अवास्तविक भूतकाल (unreal past) के नियमों के अनुसार 'as if' के बाद 'was' का प्रयोग व्याकरण के अनुसार गलत माना जाता है।\n\n**has been (रहा है):** यह Present Perfect रूप है। काल्पनिक स्थिति को सीधे दर्शाने के लिए 'were' ही एकमात्र शुद्ध रूप है।"
+  }
+]

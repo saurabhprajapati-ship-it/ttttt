@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time and Tense | Premium BSEB Class 12 English Grammar Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-theme="royal">
+  <main class="app-shell">
+    <div class="board-grid" aria-hidden="true"></div>
+
+    <!-- LEFT SIDEBAR: FIXED ICON RAIL -->
+    <aside class="icon-rail" aria-label="Quiz sidebar controls">
+      <div class="brand-orbit" aria-label="Smart Quiz branding">
+        <span>AI</span>
+      </div>
+
+      <button id="drawerToggleBtn" class="rail-button" aria-label="Toggle Question List Drawer" title="Question Index (☰)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="14" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+        </svg>
+        <span class="rail-btn-label">Index</span>
+      </button>
+
+      <button id="timerToggleBtn" class="rail-button active" aria-label="Toggle Countdown Timer" title="Timer Settings (⏱)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+        <span class="rail-btn-label">Timer</span>
+      </button>
+
+      <button id="themeToggleBtn" class="rail-button" aria-label="Switch Theme" title="Switch Theme (🎨)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a9 9 0 1 0 0 18h1.2a1.8 1.8 0 0 0 1.1-3.2 1.8 1.8 0 0 1 1.1-3.2H17a4 4 0 0 0 0-8 9 9 0 0 0-5-3.6Z"/>
+          <circle cx="7.5" cy="10.5" r="1"/>
+          <circle cx="11.5" cy="7.5" r="1"/>
+          <circle cx="16.5" cy="9.5" r="1"/>
+        </svg>
+        <span class="rail-btn-label">Theme</span>
+      </button>
+
+      <button id="eliminationToggleBtn" class="rail-button" aria-label="Toggle Elimination Method Panel" title="Elimination Method (🚫)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="8" y1="8" x2="16" y2="16"/>
+          <line x1="16" y1="8" x2="8" y2="16"/>
+        </svg>
+        <span class="rail-btn-label">Eliminate</span>
+      </button>
+
+      <button id="fullscreenBtn" class="rail-button" aria-label="Toggle Fullscreen" title="Toggle Fullscreen (⛶)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M21 16v5h-5"/>
+        </svg>
+        <span class="rail-btn-label">Screen</span>
+      </button>
+    </aside>
+
+    <!-- MAIN PRESENTATION AREA -->
+    <section class="presentation">
+      <section class="board-card">
+        <article id="slideContent" class="board-content">
+          <!-- Loading Slide (Placeholder while slides load) -->
+          <div class="board-content loading-content">
+            <h1 class="slide-title" style="text-align: center; color: var(--accent-2);">Loading Quiz...</h1>
+            <p class="teaching-line" style="text-align: center;">Retrieving database and questions. Please wait.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- SLIDE NAVIGATION FOOTER CONTROLS -->
+      <footer class="controls">
+        <button id="prevBtn" class="nav-button">Previous</button>
+        <div class="progress-shell" aria-hidden="true">
+          <span id="progressFill"></span>
+        </div>
+        <button id="nextBtn" class="nav-button">Next</button>
+      </footer>
+    </section>
+
+    <!-- LEFT COLLAPSIBLE SLIDE DRAWER (QUESTION LIST OVERVIEW) -->
+    <section id="sideDrawer" class="side-panel" aria-hidden="true">
+      <header class="panel-header">
+        <div>
+          <span id="panelEyebrow">Time and Tense (BSEB Class 12)</span>
+          <h2 id="panelTitle">Grammar Index</h2>
+        </div>
+        <button id="closeDrawerBtn" class="panel-close" aria-label="Close drawer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <div class="panel-body">
+        <div class="drawer-stats">
+          <span class="stat-pill correct"><span class="dot"></span>Correct: <strong id="drawerCorrectCount">0</strong></span>
+          <span class="stat-pill wrong"><span class="dot"></span>Wrong: <strong id="drawerWrongCount">0</strong></span>
+          <span class="stat-pill expired"><span class="dot"></span>Time Out: <strong id="drawerExpiredCount">0</strong></span>
+          <span class="stat-pill unanswered"><span class="dot"></span>Remaining: <strong id="drawerUnansweredCount">0</strong></span>
+        </div>
+        <div id="drawerQuestionList" class="drawer-question-list"></div>
+      </div>
+    </section>
+
+    <!-- THEMES PANEL (ON-DEMAND OVERLAY) -->
+    <section id="themesPanel" class="side-panel" aria-hidden="true">
+      <header class="panel-header">
+        <div>
+          <span id="themesEyebrow">Visual Preferences</span>
+          <h2 id="themesTitle">🎨 Theme Customizer</h2>
+        </div>
+        <button id="closeThemesBtn" class="panel-close" aria-label="Close themes panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <div id="themesPanelBody" class="panel-body"></div>
+    </section>
+
+    <!-- TIMER SETTINGS PANEL (ON-DEMAND OVERLAY) -->
+    <section id="timerSettingsPanel" class="side-panel" aria-hidden="true">
+      <header class="panel-header">
+        <div>
+          <span class="panel-eyebrow-text">Customize</span>
+          <h2 class="panel-title-text">⏱ Timer Settings</h2>
+        </div>
+        <button id="closeTimerSettingsBtn" class="panel-close" aria-label="Close timer settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <div class="panel-body">
+        <!-- Question Timer Group -->
+        <div class="timer-setting-group">
+          <div class="setting-label">Question Timer</div>
+          <div class="setting-description">Time limit per question</div>
+          <div class="pill-selector" id="questionTimerPills">
+            <button class="pill-option active" data-value="10">10 sec</button>
+            <button class="pill-option" data-value="15">15 sec</button>
+            <button class="pill-option" data-value="20">20 sec</button>
+            <button class="pill-option" data-value="0">OFF</button>
+          </div>
+        </div>
+        <!-- Auto-Slide Delay Group -->
+        <div class="timer-setting-group">
+          <div class="setting-label">Auto-Slide Delay</div>
+          <div class="setting-description">Delay after correct answer before next question</div>
+          <div class="pill-selector" id="autoSlideDelayPills">
+            <button class="pill-option" data-value="10">10 sec</button>
+            <button class="pill-option active" data-value="15">15 sec</button>
+            <button class="pill-option" data-value="20">20 sec</button>
+            <button class="pill-option" data-value="0">OFF</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELIMINATION PANEL (ON-DEMAND OVERLAY) -->
+    <section id="eliminationPanel" class="side-panel" aria-hidden="true">
+      <header class="panel-header">
+        <div>
+          <span id="eliminationEyebrow">Elimination Method</span>
+          <h2 id="eliminationTitle">🚫 Option Elimination</h2>
+        </div>
+        <button id="closeEliminationBtn" class="panel-close" aria-label="Close elimination panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+      <div id="eliminationPanelBody" class="panel-body">
+        <!-- Content dynamically populated -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

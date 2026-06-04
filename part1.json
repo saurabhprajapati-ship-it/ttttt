@@ -1,0 +1,302 @@
+[
+  {
+    "question": "The sun ...... in the east.",
+    "options": [
+      "rises (उगता है)",
+      "is rising (उग रहा है)",
+      "rose (उगा)",
+      "will rise (उगेगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** rises (उगता है)\n\n**Grammar Rule:** Universal Truths (चिरंतन सत्य) और प्राकृतिक नियमों (natural laws) को व्यक्त करने के लिए हमेशा Simple Present Tense (V1/V5) का प्रयोग किया जाता है।\n\n**Example:**\nThe sun rises in the east. (सूरज पूरब में उगता है।)\n\n**Identification Trick:** वाक्य में सूर्य का उगना, पृथ्वी का घूमना जैसे चिरंतन सत्य दिए हों, तो क्रिया का V1 या V5 रूप लगेगा।\n\n**Caution:** यदि वाक्य में वैज्ञानिक या सार्वभौमिक सत्य है, तो वर्तमान समय में जारी दिखने पर भी Continuous aspect ('is rising') का प्रयोग नहीं किया जाता।",
+    "elimination": "**is rising (उग रहा है):** यह Present Continuous रूप है। सार्वभौमिक सत्य के लिए continuous tense का प्रयोग नहीं होता क्योंकि सूरज हमेशा उगता है, केवल बोलते समय नहीं।\n**rose (उगा):** यह Simple Past रूप है। सूरज का उगना एक स्थायी क्रिया है, न कि केवल भूतकाल की एक घटना।\n**will rise (उगेगा):** यह Simple Future रूप है। सार्वभौमिक सत्य वर्तमान, भूत और भविष्य तीनों कालों में सत्य होता है, इसलिए इसे भविष्य काल में नहीं बांधा जाता।"
+  },
+  {
+    "question": "Water ...... at 100°C.",
+    "options": [
+      "boil (उबलता है)",
+      "is boiling (उबल रहा है)",
+      "boils (उबलता है)",
+      "boiled (उबला)"
+    ],
+    "ans": 2,
+    "explanation": "**Answer:** boils (उबलता है)\n\n**Grammar Rule:** Principles (सिद्धांत) और वैज्ञानिक तथ्यों (scientific facts) को दर्शाने के लिए Simple Present Tense का प्रयोग किया जाता है। यहाँ 'Water' एक singular uncountable noun है, इसलिए इसके साथ V5 (boils) का प्रयोग होगा।\n\n**Example:**\nWater boils at 100°C. (पानी 100°C पर उबलता है।)\n\n**Identification Trick:** जब वाक्य में वैज्ञानिक सिद्धांत (Scientific principle) जैसे 'boils at 100°C' या 'freezes at 0°C' हो, तो Simple Present Tense (V1/V5) का चयन करें।\n\n**Caution:** 'Water' के साथ प्लूरल क्रिया 'boil' (V1) का प्रयोग करना गलत है, क्योंकि uncountable nouns हमेशा singular माने जाते हैं।",
+    "elimination": "**boil (उबलता है):** यह V1 (plural) रूप है। 'Water' एक singular uncountable noun है, जिसके साथ V5 (singular) का प्रयोग होना चाहिए।\n**is boiling (उबल रहा है):** यह Present Continuous रूप है। यह तभी प्रयुक्त होता है जब कोई विशेष पानी इस क्षण उबल रहा हो, न कि सामान्य वैज्ञानिक तथ्य के लिए।\n**boiled (उबला):** यह Simple Past रूप है। यह दर्शाता है कि क्रिया भूतकाल में समाप्त हो गई, जबकि पानी का 100°C पर उबलना एक शाश्वत नियम है।"
+  },
+  {
+    "question": "Oil ...... on water.",
+    "options": [
+      "floated (तैरा)",
+      "floats (तैरता है)",
+      "is floating (तैर रहा है)",
+      "float (तैरता है)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** floats (तैरता है)\n\n**Grammar Rule:** स्थायी स्वभाव (permanent property) और प्राकृतिक नियमों को व्यक्त करने के लिए Simple Present Tense का प्रयोग होता है। 'Oil' एक singular uncountable noun है, जिसके साथ V5 (floats) का प्रयोग होता है।\n\n**Example:**\nOil floats on water. (तेल पानी पर तैरता है।)\n\n**Identification Trick:** यदि वाक्य में किसी पदार्थ का स्वाभाविक गुण (physical property) जैसे पानी पर तैरना दिखाया गया हो, तो V1/V5 का प्रयोग करें।\n\n**Caution:** तेल का तैरना एक निरंतर चलने वाला भौतिक गुण है, इसलिए इसके लिए 'is floating' का प्रयोग अस्थायी क्रिया को दर्शाने के लिए ही हो सकता है, सामान्य नियम के लिए नहीं।",
+    "elimination": "**floated (तैरा):** यह Simple Past रूप है, जो केवल एक बार भूतकाल में हुई क्रिया को दर्शाता है, जबकि यह एक शाश्वत सत्य है।\n**is floating (तैर रहा है):** यह Present Continuous रूप है, जो किसी विशिष्ट समय पर हो रही अस्थायी क्रिया को दर्शाता है, न कि तेल के सामान्य वैज्ञानिक गुण को।\n**float (तैरता है):** यह V1 (plural) रूप है। 'Oil' एक singular noun है, इसलिए इसके साथ plural verb का प्रयोग गलत है।"
+  },
+  {
+    "question": "The Ganges ...... from the Himalayas.",
+    "options": [
+      "is springing (निकल रही है)",
+      "springs (निकलती है)",
+      "spring (निकलती है)",
+      "sprang (निकली)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** springs (निकलती है)\n\n**Grammar Rule:** भौगोलिक सत्यों (geographical facts) और स्थायी कार्य-व्यापार (permanent activities) के लिए Simple Present Tense (V1/V5) का प्रयोग होता है। 'The Ganges' एक singular subject है, इसलिए इसके साथ V5 (springs) प्रयुक्त होगा।\n\n**Example:**\nThe Ganges springs from the Himalayas. (गंगा हिमालय से निकलती है।)\n\n**Identification Trick:** नदियों का उद्गम स्थल (origin of rivers) हमेशा स्थायी भौगोलिक सत्य होता है, इसलिए यहाँ Simple Present का प्रयोग होता है।\n\n**Caution:** यद्यपि गंगा वर्तमान में भी बह रही है, फिर भी उद्गम स्थल के स्थायी स्रोत को दर्शाने के लिए 'is springing' का प्रयोग सर्वथा अनुचित है।",
+    "elimination": "**is springing (निकल रही है):** यह Present Continuous रूप है। यह दर्शाता है कि क्रिया अस्थायी है और अभी चल रही है, जबकि गंगा का निकलना एक शाश्वत भौगोलिक तथ्य है।\n**spring (निकलती है):** यह V1 (plural) रूप है। 'The Ganges' एक singular noun है, अतः इसके साथ V1 का प्रयोग व्याकरणिक रूप से अशुद्ध है।\n**sprang (निकली):** यह Simple Past रूप है। यह दर्शाता है कि क्रिया केवल अतीत में पूरी हुई थी, जो कि गंगा के सतत प्रवाह के लिए गलत है।"
+  },
+  {
+    "question": "Two and two ...... four.",
+    "options": [
+      "makes (बनाता है)",
+      "are making (बना रहे हैं)",
+      "made (बनाया)",
+      "will make (बनाएगा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** makes (बनाता है)\n\n**Grammar Rule:** गणितीय सिद्धांतों (mathematical facts) और चिरंतन सत्यों के लिए Simple Present Tense का प्रयोग होता है। 'Two and two' को एक एकल इकाई (single unit) माना जाता है, इसलिए singular verb 'makes' या 'is' का प्रयोग सही है।\n\n**Example:**\nTwo and two makes four. (दो और दो चार होते हैं।)\n\n**Identification Trick:** जब भी गणितीय जोड़ या गणना (calculation) जैसे 'Two and two' आए, तो क्रिया के V5 (makes) या singular form (is) का प्रयोग करें।\n\n**Caution:** कुछ लोग इसे plural subject मानकर V1 (make) का प्रयोग करते हैं, लेकिन व्याकरणिक रूप से एकल गणितीय परिणाम होने के कारण V5 (makes) अधिक उपयुक्त है।",
+    "elimination": "**are making (बना रहे हैं):** यह Present Continuous रूप है। दो और दो का चार होना एक शाश्वत सत्य है, न कि कोई अस्थायी प्रक्रिया जो अभी चल रही हो।\n**made (बनाया):** यह Simple Past रूप है। यह दर्शाता है कि अतीत में दो और दो चार होते थे, पर अब नहीं, जो कि तर्कहीन है।\n**will make (बनाएगा):** यह Simple Future रूप है। गणितीय सत्य भविष्य में ही नहीं, बल्कि हर समय सत्य रहता है।"
+  },
+  {
+    "question": "He always ...... by bus.",
+    "options": [
+      "goes (जाता है)",
+      "is going (जा रहा है)",
+      "go (जाते हैं)",
+      "went (गया)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** goes (जाता है)\n\n**Grammar Rule:** वर्तमान की आदत (present habit) या नियमित रूप से होने वाले कार्यों को दर्शाने के लिए Simple Present Tense का प्रयोग होता है। 'Always' जैसे adverbs of frequency इस बात का संकेत देते हैं। 'He' के साथ V5 (goes) का प्रयोग होगा।\n\n**Example:**\nHe always goes by bus. (वह हमेशा बस से जाता है।)\n\n**Identification Trick:** वाक्य में 'always', 'daily', 'everyday', 'never' जैसे शब्द होने पर वाक्य Simple Present Tense (V1/V5) में होगा।\n\n**Caution:** 'Always' होने पर भी Present Continuous (is going) का प्रयोग तब तक नहीं किया जाता जब तक कि झुंझलाहट या शिकायत का भाव न हो।",
+    "elimination": "**is going (जा रहा है):** यह Present Continuous रूप है। 'Always' के साथ सामान्य आदत दिखाने के लिए continuous tense का प्रयोग अशुद्ध माना जाता है।\n**go (जाते हैं):** यह V1 (plural) रूप है। 'He' एक singular subject है, जिसके साथ V5 (goes) लगना अनिवार्य है।\n**went (गया):** यह Simple Past रूप है। यह भूतकाल की आदत या घटना को दर्शाता है, जबकि यहाँ वर्तमान की आदत की बात हो रही है।"
+  },
+  {
+    "question": "She ...... to the cinema every Sunday.",
+    "options": [
+      "is going (जा रही है)",
+      "go (जाती है)",
+      "went (गई)",
+      "goes (जाती है)"
+    ],
+    "ans": 3,
+    "explanation": "**Answer:** goes (जाती है)\n\n**Grammar Rule:** नियमित समयांतराल (regular intervals) पर होने वाले कार्यों (repeated actions) के लिए Simple Present Tense का प्रयोग होता है। 'Every Sunday' इस आवृत्ति को दर्शाता है। Singular subject 'She' के साथ V5 (goes) का प्रयोग किया जाता है।\n\n**Example:**\nShe goes to the cinema every Sunday. (वह हर रविवार को सिनेमा जाती है।)\n\n**Identification Trick:** वाक्य में 'every Sunday', 'every week', 'every year' जैसे समयसूचक शब्द Simple Present की पहचान हैं।\n\n**Caution:** नियमित रूप से होने वाले कार्य के लिए Present Continuous का प्रयोग न करें, क्योंकि वह बोलते समय जारी क्रिया को दर्शाता है।",
+    "elimination": "**is going (जा रही है):** यह Present Continuous रूप है। यह दर्शाता है कि वह अभी जा रही है, न कि हर रविवार को जाने की उसकी नियमित आदत।\n**go (जाती है):** यह V1 (plural) रूप है। 'She' singular subject है, इसलिए इसके साथ 'go' गलत है।\n**went (गई):** यह Simple Past रूप है। यह अतीत की घटना को बताता है, वर्तमान की नियमित आदत को नहीं।"
+  },
+  {
+    "question": "I never ...... a lie.",
+    "options": [
+      "tell (बोलता हूँ)",
+      "am telling (बोल रहा हूँ)",
+      "tells (बोलता है)",
+      "told (बोला)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** tell (बोलता हूँ)\n\n**Grammar Rule:** आदतन कार्यों (habitual actions) को नकारात्मक रूप से बताने के लिए 'never' के साथ Simple Present Tense (V1/V5) का प्रयोग होता है। First-person pronoun 'I' के साथ हमेशा V1 (tell) प्रयुक्त होता है।\n\n**Example:**\nI never tell a lie. (मैं कभी झूठ नहीं बोलता हूँ।)\n\n**Identification Trick:** वाक्य में 'never' या 'seldom' शब्द होने पर क्रिया का V1/V5 रूप ही चुना जाता है।\n\n**Caution:** 'I' के साथ V5 (tells) का प्रयोग करना व्याकरणिक रूप से गलत है, क्योंकि 'I' singular होते हुए भी plural verb structure (V1) लेता है।",
+    "elimination": "**am telling (बोल रहा हूँ):** यह Present Continuous रूप है। आदत को continuous form में नहीं दर्शाया जाता क्योंकि झूठ न बोलना एक स्थायी सिद्धांत है, अस्थायी नहीं।\n**tells (बोलता है):** यह V5 (singular) रूप है। 'I' के साथ V5 का प्रयोग अमान्य है, केवल V1 (tell) सही है।\n**told (बोला):** यह Simple Past रूप है। यह अतीत की घटना को बताता है, जबकि 'I never tell a lie' एक वर्तमान स्वभाव है।"
+  },
+  {
+    "question": "We seldom ...... to the movies.",
+    "options": [
+      "are going (जा रहे हैं)",
+      "go (जाते हैं)",
+      "goes (जाता है)",
+      "went (गए)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** go (जाते हैं)\n\n**Grammar Rule:** वैसे कार्य जो बहुत कम या कभी-कभार होते हैं, उन्हें दर्शाने के लिए 'seldom' (शायद ही कभी/कभी-कभार) के साथ Simple Present Tense का प्रयोग होता है। Plural subject 'We' के साथ V1 (go) का प्रयोग होता है।\n\n**Example:**\nWe seldom go to the movies. (हमलोग कभी कभार सिनेमा जाते हैं।)\n\n**Identification Trick:** वाक्य में 'seldom', 'rarely', 'scarcely' जैसे adverbs of frequency देखने पर V1/V5 क्रिया का चयन करें।\n\n**Caution:** 'Seldom' नकारात्मक अर्थ रखता है, इसलिए इसके साथ 'do not' का प्रयोग न करें (उदा. 'We seldom do not go' गलत है)।",
+    "elimination": "**are going (जा रहे हैं):** यह Present Continuous रूप है। यह वर्तमान क्षण की अस्थायी क्रिया को दर्शाता है, जबकि 'seldom' आदत या नियमित आवृत्ति को व्यक्त करता है।\n**goes (जाता है):** यह V5 (singular) रूप है। 'We' एक plural subject है, जिसके साथ V5 का प्रयोग व्याकरण सम्मत नहीं है।\n**went (गए):** यह Simple Past रूप है। यह बीते समय की बात करता है, जबकि 'seldom' सामान्य आदत को वर्तमान काल में दर्शाता है।"
+  },
+  {
+    "question": "They often ...... that hard work brings success.",
+    "options": [
+      "are saying (कह रहे हैं)",
+      "say (कहते हैं)",
+      "says (कहता है)",
+      "said (कहा)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** say (कहते हैं)\n\n**Grammar Rule:** आदतन या बार-बार दोहराए जाने वाले बयानों के लिए 'often' (अक्सर) के साथ Simple Present Tense का प्रयोग किया जाता है। Plural subject 'They' के साथ V1 (say) का प्रयोग होता है।\n\n**Example:**\nThey often say so. (वे लोग अक्सर ऐसा कहते हैं।)\n\n**Identification Trick:** जब वाक्य में 'often' (अक्सर) या 'usually' लगा हो, तो क्रिया का V1/V5 रूप ही चुना जाता है।\n\n**Caution:** 'often' के साथ 'are saying' का प्रयोग न करें, क्योंकि continuous tense किसी विशिष्ट क्रिया के जारी रहने को दिखाता है, बार-बार होने वाली आदत को नहीं।",
+    "elimination": "**are saying (कह रहे हैं):** यह Present Continuous रूप है। यह इंगित करता है कि वे अभी बोल रहे हैं, जबकि 'often' एक आवर्ती स्वभाव को दिखाता है।\n**says (कहता है):** यह V5 (singular) रूप है। 'They' plural subject है, इसलिए इसके साथ singular verb 'says' का प्रयोग गलत है।\n**said (कहा):** यह Simple Past रूप है। यह किसी पूर्व घटना को दर्शाता है, वर्तमान की नियमित आदत को नहीं।"
+  },
+  {
+    "question": "I ...... you very well.",
+    "options": [
+      "am knowing (जान रहा हूँ)",
+      "know (जानता हूँ)",
+      "knows (जानता है)",
+      "have been knowing (जानता आ रहा हूँ)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** know (जानता हूँ)\n\n**Grammar Rule:** 'Know' एक stative verb (अवस्था दर्शाने वाली क्रिया) है, जो मानसिक स्थिति को बताती है। Stative verbs का प्रयोग सामान्यतः Continuous aspect (is/am/are + V4) में नहीं होता है। अतः इसे Simple Present (know) में लिखा जाता है।\n\n**Example:**\nI know you. (मैं आपको जानता हूँ।)\n\n**Identification Trick:** यदि वाक्य में 'know', 'believe', 'understand' जैसी क्रियाएं हों, तो रहा हूँ/रही हूँ के अर्थ में भी Simple Present (V1/V5) चुनें।\n\n**Caution:** हिंदी में भले ही \"मैं जान रहा हूँ\" बोला जाए, लेकिन अंग्रेजी में \"I am knowing\" लिखना पूर्णतः अशुद्ध है।",
+    "elimination": "**am knowing (जान रहा हूँ):** यह व्याकरणिक रूप से गलत है क्योंकि 'know' एक non-progressive/stative verb है जिसका continuous form नहीं होता।\n**knows (जानता है):** यह V5 (singular) रूप है। 'I' के साथ V1 (know) का प्रयोग होता है, V5 का नहीं।\n**have been knowing (जानता आ रहा हूँ):** Present Perfect Continuous भी 'know' के साथ अमान्य है क्योंकि stative verbs continuous aspect नहीं लेते।"
+  },
+  {
+    "question": "She ...... in God.",
+    "options": [
+      "believes (विश्वास करती है)",
+      "is believing (विश्वास कर रही है)",
+      "believe (विश्वास करती है)",
+      "has been believing (विश्वास करती आ रही है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** believes (विश्वास करती है)\n\n**Grammar Rule:** 'Believe' (विश्वास करना) मानसिक विश्वास और भावनाओं को दर्शाने वाली stative verb है। इसका प्रयोग continuous tense में नहीं होता, बल्कि Simple Present Tense में होता है। 'She' singular subject होने के कारण V5 (believes) का प्रयोग होगा।\n\n**Example:**\nShe believes in God. (वह भगवान में विश्वास करती है।)\n\n**Identification Trick:** विश्वास (belief), भावना (feeling) या मानसिक स्थिति दर्शाने वाले वाक्यों में V1/V5 का प्रयोग करें, न कि continuous का।\n\n**Caution:** \"She is believing\" लिखना व्याकरण की दृष्टि से गंभीर त्रुटि है क्योंकि विश्वास एक स्थायी मानसिक स्थिति है, न कि अस्थायी रूप से चलने वाली कोई भौतिक क्रिया।",
+    "elimination": "**is believing (विश्वास कर रही है):** 'Believe' एक stative verb है, इसलिए इसका continuous form (is believing) अशुद्ध है।\n**believe (विश्वास करती है):** यह V1 (plural) रूप है। 'She' singular subject है, अतः यहाँ V5 (believes) ही सही होगा।\n**has been believing (विश्वास करती आ रही है):** 'Believe' का प्रयोग perfect continuous में भी नहीं किया जा सकता।"
+  },
+  {
+    "question": "He ...... a big house.",
+    "options": [
+      "is owning (रख रहा है)",
+      "owns (रखता है)",
+      "own (रखते हैं)",
+      "has been owning (रखता आ रहा है)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** owns (रखता है)\n\n**Grammar Rule:** स्वामित्व (possession) दर्शाने वाली क्रियाएं जैसे 'own', 'have', 'belong to' stative verbs होती हैं। इनका प्रयोग continuous tense में अधिकार दिखाने के लिए नहीं होता है। अतः Simple Present (owns) का प्रयोग सही है।\n\n**Example:**\nHe owns a car. (वह एक कार रखता है।)\n\n**Identification Trick:** जब वाक्य में किसी वस्तु पर अधिकार (ownership/possession) दर्शाया गया हो, तो क्रिया के V1/V5 रूप का ही प्रयोग करें।\n\n**Caution:** \"He is owning a house\" बोलना या लिखना गलत है, क्योंकि स्वामित्व कोई क्रिया नहीं बल्कि एक स्थिर अवस्था (state) है।",
+    "elimination": "**is owning (रख रहा है):** 'Own' एक stative verb है जो possession दिखाता है, इसलिए continuous रूप 'is owning' गलत है।\n**own (रखते हैं):** यह V1 (plural) रूप है। 'He' singular subject है, जिसके साथ V5 (owns) का प्रयोग होना चाहिए।\n**has been owning (रखता आ रहा है):** स्वामित्व दर्शाने के लिए perfect continuous का प्रयोग वर्जित है।"
+  },
+  {
+    "question": "They ...... this difficult rule now.",
+    "options": [
+      "are understanding (समझ रहे हैं)",
+      "understand (समझते हैं)",
+      "understands (समझता है)",
+      "understood (समझा)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** understand (समझते हैं)\n\n**Grammar Rule:** 'Understand' (समझना) एक mental activity (मानसिक गतिविधि) दर्शाने वाली stative verb है। वाक्य में 'now' लगे होने के बावजूद continuous tense का प्रयोग न होकर Simple Present Tense का ही प्रयोग होगा। Plural subject 'They' के साथ V1 (understand) लगेगा।\n\n**Example:**\nThey understand this rule. (वे लोग इस नियम को समझते हैं।)\n\n**Identification Trick:** समझ (mental comprehension) से संबंधित क्रियाएं जैसे 'understand', 'remember', 'forget' के साथ Simple Present का प्रयोग करें।\n\n**Caution:** वाक्य में 'now' (अब) देखकर छात्र अक्सर Present Continuous (are understanding) चुन लेते हैं, जो stative verbs के नियम के अनुसार गलत है।",
+    "elimination": "**are understanding (समझ रहे हैं):** 'Understand' continuous format में प्रयोग नहीं हो सकता क्योंकि यह बौद्धिक अवस्था है, कोई अस्थायी शारीरिक प्रक्रिया नहीं।\n**understands (समझता है):** यह V5 (singular) रूप है। 'They' plural subject है, अतः plural verb (understand) ही सही होगा।\n**understood (समझा):** यह Simple Past रूप है। यहाँ वर्तमान की स्थिति की बात हो रही है, इसलिए past tense अनुपयुक्त है।"
+  },
+  {
+    "question": "I ...... something burning in the kitchen.",
+    "options": [
+      "am smelling (सूँघ रहा हूँ)",
+      "smell (गंध आ रही है)",
+      "smells (गंध आती है)",
+      "smelled (गंध आई)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** smell (गंध आ रही है)\n\n**Grammar Rule:** ज्ञानेंद्रियों के अनुभव (verbs of perception) जैसे 'smell', 'see', 'hear', 'taste', 'feel' stative verbs होते हैं। जब इनसे स्वतः होने वाले अनुभव का बोध हो, तो continuous tense के बजाय Simple Present Tense का प्रयोग होता है।\n\n**Example:**\nI smell something burning. (मुझे कुछ जलने की गंध आ रही है।)\n\n**Identification Trick:** ज्ञानेंद्रियों (senses) के अनैच्छिक अनुभव (involuntary perception) जैसे गंध आना, सुनाई देना आदि में V1/V5 का प्रयोग करें।\n\n**Caution:** यदि कोई जानबूझकर किसी चीज़ को सूंघ रहा हो (active action), तब 'is smelling' सही हो सकता है (उदा. 'She is smelling the flower'), परंतु सामान्य गंध आने के लिए केवल 'smell' सही है।",
+    "elimination": "**am smelling (सूँघ रहा हूँ):** यहाँ जलने की गंध स्वतः आ रही है, यह कोई जानबूझकर की जाने वाली ऐच्छिक क्रिया नहीं है। अतः continuous रूप अशुद्ध है।\n**smells (गंध आती है):** यह V5 (singular) रूप है। First-person pronoun 'I' के साथ V1 (smell) का प्रयोग होता है।\n**smelled (गंध आई):** यह Simple Past रूप है, जो वर्तमान के अनुभव को व्यक्त नहीं करता।"
+  },
+  {
+    "question": "The college ...... in October.",
+    "options": [
+      "reopen (पुनः खुलेगा)",
+      "is reopening (पुनः खुल रहा है)",
+      "reopens (पुनः खुलेगा)",
+      "reopened (पुनः खुला)"
+    ],
+    "ans": 2,
+    "explanation": "**Answer:** reopens (पुनः खुलेगा)\n\n**Grammar Rule:** पूर्व-निर्धारित समय-सारणी (official timetable or schedule) के तहत भविष्य में होने वाले कार्यों को व्यक्त करने के लिए Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'The college' singular subject है, इसलिए V5 (reopens) सही है।\n\n**Example:**\nThe college reopens in October. (कॉलेज अक्टूबर में फिर खुलेगा।)\n\n**Identification Trick:** जब भी आधिकारिक कार्यक्रम (official schedules) जैसे स्कूल/कॉलेज का खुलना या बंद होना भविष्य के समय ('in October', 'tomorrow') के साथ दिया हो, तो V1/V5 का प्रयोग करें।\n\n**Caution:** हिंदी में \"खुलेगा\" देखकर छात्र Future Tense (will reopen) ढूंढते हैं, लेकिन आधिकारिक योजनाओं के लिए Simple Present ही सबसे मानक और शुद्ध रूप है।",
+    "elimination": "**reopen (पुनः खुलेगा):** यह V1 (plural) रूप है। 'The college' singular subject है, इसलिए इसके साथ V5 (reopens) आना चाहिए।\n**is reopening (पुनः खुल रहा है):** Present Continuous का प्रयोग व्यक्तिगत भविष्य की योजनाओं (personal plans) के लिए होता है, आधिकारिक समय-सारणी के लिए नहीं।\n**reopened (पुनः खुला):** यह Simple Past रूप है जो अतीत में हो चुकी घटना को बताता है, जबकि यहाँ अक्टूबर (भविष्य) की बात की जा रही है।"
+  },
+  {
+    "question": "The plane ...... at 10 a.m. tomorrow.",
+    "options": [
+      "takes off (उड़ेगा)",
+      "is taking off (उड़ रहा है)",
+      "take off (उड़ेगा)",
+      "took off (उड़ा)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** takes off (उड़ेगा)\n\n**Grammar Rule:** विमानों, ट्रेनों और सार्वजनिक परिवहन के निर्धारित प्रस्थान (scheduled departure) के लिए Simple Present Tense (V1/V5) का प्रयोग किया जाता है। 'The plane' singular subject है, इसलिए V5 (takes off) का प्रयोग होगा।\n\n**Example:**\nThe plane takes off at 10 a.m. (विमान दस बजे उड़ेगा।)\n\n**Identification Trick:** परिवहन का समय (train/plane schedule) और भविष्य का समयसूचक शब्द (tomorrow, next week) होने पर Simple Present का प्रयोग करें।\n\n**Caution:** यद्यपि व्यक्तिगत कार्यों के लिए 'is leaving' या 'is going to fly' सही हो सकता है, लेकिन आधिकारिक विमान सेवा के समय के लिए 'takes off' सबसे उपयुक्त है।",
+    "elimination": "**is taking off (उड़ रहा है):** Present Continuous रूप है। यह दर्शाता है कि विमान अभी उड़ रहा है या कोई व्यक्तिगत अनौपचारिक योजना है।\n**take off (उड़ेगा):** यह V1 (plural) रूप है। 'The plane' singular subject है, इसलिए singular verb (takes off) ही लगेगा।\n**took off (उड़ा):** यह Simple Past रूप है, जो कल सुबह 10 बजे (भविष्य) की निर्धारित उड़ान के लिए असंगत है।"
+  },
+  {
+    "question": "The Chief Minister ...... here tomorrow.",
+    "options": [
+      "arrives (पहुँचेंगे)",
+      "will arrive (पहुँचेंगे)",
+      "arrive (पहुँचते हैं)",
+      "arrived (पहुँचे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** arrives (पहुँचेंगे)\n\n**Grammar Rule:** वीआईपी (VIPs) या सरकारी पदाधिकारियों के आधिकारिक दौरों (official visits) की पूर्व-नियोजित योजनाओं के लिए Simple Present Tense (V1/V5) को व्याकरणिक रूप से सबसे शुद्ध माना जाता है। 'The Chief Minister' singular subject है, इसलिए V5 (arrives) लगेगा।\n\n**Example:**\nThe Chief Minister arrives here tomorrow. (मुख्यमंत्री कल यहाँ पहुँचेंगे।)\n\n**Identification Trick:** महत्वपूर्ण व्यक्तियों के पूर्व-निर्धारित सरकारी कार्यक्रमों (official tours) के साथ भविष्यसूचक शब्द (tomorrow, next week) होने पर Simple Present Tense चुनें।\n\n**Caution:** बोलचाल की अंग्रेजी में 'will arrive' भी प्रयुक्त होता है, परंतु व्याकरणिक नियमों और परीक्षाओं (विशेषकर BSEB Class 12) के अनुसार आधिकारिक दौरों के लिए Simple Present ही सही उत्तर माना जाता है।",
+    "elimination": "**will arrive (पहुँचेंगे):** यह Simple Future रूप है। आधिकारिक और निश्चित तौर पर तय कार्यक्रमों के लिए व्याकरण में Future Tense के बजाय Simple Present को प्राथमिकता दी जाती है।\n**arrive (पहुँचते हैं):** यह V1 (plural) रूप है। 'The Chief Minister' singular subject है, अतः V5 (arrives) ही सही होगा।\n**arrived (पहुँचे):** यह Simple Past रूप है। यह बीते समय की बात करता है, जबकि दौरा 'tomorrow' (कल) होने वाला है।"
+  },
+  {
+    "question": "He ...... for London next Sunday.",
+    "options": [
+      "is leaving (रवाना हो रहा है)",
+      "leaves (रवाना होगा)",
+      "leave (रवाना होगा)",
+      "left (रवाना हुआ)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** leaves (रवाना होगा)\n\n**Grammar Rule:** पूर्व-निर्धारित व्यक्तिगत कार्यक्रमों (fixed personal arrangements) को व्यक्त करने के लिए भी Simple Present Tense का प्रयोग किया जाता है, जब उसके साथ निश्चित भविष्य का समयसूचक शब्द दिया हो। 'He' के साथ V5 (leaves) प्रयुक्त होगा।\n\n**Example:**\nHe leaves for London next Sunday. (वह अगले रविवार को लंदन रवाना होगा।)\n\n**Identification Trick:** वाक्य में 'next Sunday', 'next week' जैसे भविष्य के समयसूचक शब्द और प्रस्थान (departure) की निश्चित योजना हो, तो V1/V5 का प्रयोग करें।\n\n**Caution:** हालांकि ऐसे व्यक्तिगत मामलों में Present Continuous (is leaving) भी सही माना जाता है, लेकिन जब परीक्षा में 'leaves' और 'leave' जैसे विकल्प हों, तो Simple Present ही प्राथमिकता पाता है।",
+    "elimination": "**is leaving (रवाना हो रहा है):** हालांकि यह अनौपचारिक रूप से सही है, लेकिन निश्चित और पूर्व-निर्धारित प्रस्थान के लिए Simple Present (leaves) का प्रयोग व्याकरण में अधिक प्रमाणिक माना जाता है।\n**leave (रवाना होगा):** यह V1 (plural) रूप है। 'He' singular subject है, इसलिए singular verb (leaves) आवश्यक है।\n**left (रवाना हुआ):** यह Simple Past रूप है, जो भविष्य के समय 'next Sunday' के साथ मेल नहीं खाता।"
+  },
+  {
+    "question": "Her marriage ...... in May next year.",
+    "options": [
+      "is coming off (होने जा रही है)",
+      "comes off (होगी)",
+      "come off (होगी)",
+      "came off (हुई)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** comes off (होगी)\n\n**Grammar Rule:** किसी महत्वपूर्ण पारिवारिक या सामाजिक कार्यक्रम की पूर्व-निर्धारित तिथि (fixed wedding/event date) को व्यक्त करने के लिए Simple Present Tense का प्रयोग किया जाता है। 'Her marriage' singular subject है, इसलिए V5 (comes off) सही है।\n\n**Example:**\nHer marriage comes off in May. (उनकी शादी मई में होगी।)\n\n**Identification Trick:** वाक्य में विवाह या किसी समारोह के संपन्न होने ('come off') की बात हो और भविष्य का महीना/वर्ष दिया हो, तो V1/V5 का प्रयोग करें।\n\n**Caution:** हिंदी में \"होगी\" (will take place) का अनुवाद देखकर Future Tense का भ्रम हो सकता है, लेकिन पूर्व-निर्धारित योजना होने के कारण Simple Present ही शुद्ध है।",
+    "elimination": "**is coming off (होने जा रही है):** यह continuous form है, जो अस्थायी या तत्काल होने वाले कार्यों को दिखाता है, न कि लंबी दूरी के पूर्व-नियोजित कार्यक्रमों को।\n**come off (होगी):** यह V1 (plural) रूप है। 'Her marriage' singular noun है, अतः singular verb (comes off) का प्रयोग होगा।\n**came off (हुई):** यह Simple Past रूप है जो भूतकाल के विवाह को दर्शाता है, जबकि यहाँ 'next year' (अगले वर्ष) की बात हो रही है।"
+  },
+  {
+    "question": "We shall get wet if it ...... ",
+    "options": [
+      "will rain (वर्षा होगी)",
+      "rains (वर्षा होती है)",
+      "rain (वर्षा होती है)",
+      "is raining (वर्षा हो रही है)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** rains (वर्षा होती है)\n\n**Grammar Rule:** Conditional Sentence (शर्तसूचक वाक्य) में यदि Principal Clause (मुख्य वाक्य) Future Tense (shall/will + V1) में हो, तो Conditional Clause (if, when, unless आदि से शुरू होने वाला भाग) हमेशा Simple Present Tense (V1/V5) में होता है। 'It' के साथ V5 (rains) का प्रयोग होगा।\n\n**Example:**\nWe shall get wet if it rains. (यदि वर्षा होगी, तो हम भीग जाएँगे।)\n\n**Identification Trick:** यदि वाक्य के एक भाग में 'shall/will' हो और दूसरे भाग की शुरुआत 'if' से हो, तो 'if' वाले भाग में V1/V5 (Simple Present) का प्रयोग करें।\n\n**Caution:** हिंदी में दोनों तरफ \"होगी/जाएँगे\" (भविष्य) होने पर भी अंग्रेजी में 'if' वाले भाग में कभी भी 'will/shall' का प्रयोग नहीं किया जाता।",
+    "elimination": "**will rain (वर्षा होगी):** Conditional Clause (if वाला भाग) में Future tense (will/shall) का प्रयोग पूर्णतः वर्जित है।\n**rain (वर्षा होती है):** यह V1 (plural) रूप है। 'It' एक singular pronoun (third person) है, जिसके साथ V5 (rains) आवश्यक है।\n**is raining (वर्षा हो रही है):** शर्तसूचक वाक्यों में सामान्यतः continuous aspect का प्रयोग नहीं होता जब तक कि क्रिया के उस क्षण जारी रहने की अनिवार्य शर्त न हो।"
+  },
+  {
+    "question": "If he ...... fast, he will win the race.",
+    "options": [
+      "will run (दौड़ेगा)",
+      "runs (दौड़ता है)",
+      "run (दौड़ता है)",
+      "is running (दौड़ रहा है)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** runs (दौड़ता है)\n\n**Grammar Rule:** यदि Conditional Clause वाक्य के आरंभ में आए, तो भी नियम समान रहता है। 'If' वाले conditional clause में Simple Present Tense (V1/V5) का प्रयोग होता है और मुख्य clause में Simple Future (will + V1) का। 'he' के साथ V5 (runs) का प्रयोग होगा।\n\n**Example:**\nIf he runs fast, he will win. (यदि वह तेज दौड़ेगा, तो वह जीतेगा।)\n\n**Identification Trick:** वाक्य में 'if' से शुरू होने वाले पहले भाग में खाली स्थान हो और दूसरे भाग में 'will win' (Future) हो, तो पहले भाग में V1/V5 का चयन करें।\n\n**Caution:** 'If he will run' लिखना गलत है। 'If' के तुरंत बाद 'will/shall' का प्रयोग व्याकरण विरुद्ध है।",
+    "elimination": "**will run (दौड़ेगा):** Conditional clause (If-clause) में भविष्य काल की क्रिया (will/shall) का प्रयोग अशुद्ध है।\n**run (दौड़ता है):** यह V1 (plural) रूप है। 'He' singular subject है, इसलिए इसके साथ V5 (runs) का प्रयोग होना चाहिए।\n**is running (दौड़ रहा है):** शर्त को सामान्यतः Simple Present में दर्शाया जाता है, continuous में नहीं।"
+  },
+  {
+    "question": "Unless you ...... hard, you will not succeed.",
+    "options": [
+      "will work (परिश्रम करोगे)",
+      "work (परिश्रम करते हो)",
+      "works (परिश्रम करता है)",
+      "do not work (परिश्रम नहीं करते हो)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** work (परिश्रम करते हो)\n\n**Grammar Rule:** 'Unless' (जब तक... नहीं) शर्त (condition) को दर्शाने वाला नकारात्मक शब्द है। इसके साथ वाले clause में Simple Present Tense (V1/V5) का प्रयोग होता है। 'You' के साथ V1 (work) का प्रयोग होगा।\n\n**Example:**\nUnless you work hard, you will not succeed. (जब तक तुम कठिन परिश्रम नहीं करोगे, तुम सफल नहीं होगे।)\n\n**Identification Trick:** वाक्य में 'unless' होने पर उसके तुरंत बाद वाले clause में Simple Present (V1/V5) का प्रयोग करें और ध्यान रखें कि यह भाग सकारात्मक क्रिया लेता है।\n\n**Caution:** 'Unless' स्वयं नकारात्मक (negative) है, इसलिए इसके साथ वाले clause में 'not' या 'do not' का प्रयोग दोबारा नहीं किया जाता।",
+    "elimination": "**will work (परिश्रम करोगे):** Conditional clause (Unless-clause) में Future tense (will/shall) का प्रयोग वर्जित है।\n**works (परिश्रम करता है):** यह V5 (singular) रूप है। 'You' के साथ हमेशा V1 (work) का प्रयोग होता है।\n**do not work (परिश्रम नहीं करते हो):** 'Unless' के साथ 'not' का प्रयोग double negative बना देता है, जो व्याकरणिक रूप से अशुद्ध है।"
+  },
+  {
+    "question": "Until the doctor ...... , the patient will not get up.",
+    "options": [
+      "comes (आता है)",
+      "will come (आएगा)",
+      "come (आता है)",
+      "does not come (नहीं आता है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** comes (आता है)\n\n**Grammar Rule:** 'Until' समय सीमा (time limit) को दर्शाने वाला नकारात्मक शब्द है। Conditional sentence में 'until' वाले clause में Simple Present Tense (V1/V5) का प्रयोग होता है और मुख्य clause में Simple Future। 'The doctor' singular subject है, अतः V5 (comes) का प्रयोग होगा।\n\n**Example:**\nUntil the doctor comes, the patient will not get up. (जब तक डॉक्टर नहीं आएगा, रोगी नहीं उठेगा।)\n\n**Identification Trick:** वाक्य में 'until' (समय आधारित शर्त) होने पर उसके बाद वाले clause में Simple Present (V1/V5) का प्रयोग करें और उसमें नकारात्मक शब्द 'not' न लगाएं।\n\n**Caution:** 'Unless' शर्त (condition) के लिए और 'Until' समय (time) के लिए होता है। दोनों के ही clause में 'not' या 'will' का प्रयोग वर्जित है।",
+    "elimination": "**will come (आएगा):** Until-clause (conditional/time clause) में Future tense (will/shall) का प्रयोग व्याकरण सम्मत नहीं है।\n**come (आता है):** यह V1 (plural) रूप है। 'The doctor' singular subject है, इसलिए V5 (comes) ही सही होगा।\n**does not come (नहीं आता है):** 'Until' खुद नकारात्मक है, अतः इसके साथ दोबारा 'does not' का प्रयोग करना व्याकरणिक त्रुटि है।"
+  },
+  {
+    "question": "We shall start as soon as we ...... ready.",
+    "options": [
+      "will be (होंगे)",
+      "are (होते हैं)",
+      "am (हूँ)",
+      "were (थे)"
+    ],
+    "ans": 1,
+    "explanation": "**Answer:** are (होते हैं)\n\n**Grammar Rule:** 'As soon as' (जैसे ही) से शुरू होने वाले clause में Simple Present (is/are/am या V1/V5) का प्रयोग होता है जब मुख्य clause Simple Future (shall start) में हो। 'We' plural subject है, इसलिए इसके साथ 'are' का प्रयोग होगा।\n\n**Example:**\nWe shall start as soon as we are ready. (जैसे ही हम तैयार होंगे, हम प्रस्थान करेंगे।)\n\n**Identification Trick:** यदि वाक्य का एक भाग Simple Future (shall/will + V1) में हो और दूसरा भाग 'as soon as' से शुरू हो, तो उसमें Present Be-verb (is/are/am) या V1/V5 का प्रयोग करें।\n\n**Caution:** हिंदी के प्रभाव में आकर 'as soon as we will be ready' न लिखें, क्योंकि समय/शर्त वाले clause में Future modal (will/shall) का प्रयोग वर्जित है।",
+    "elimination": "**will be (होंगे):** Time/conditional clause ('as soon as' वाला भाग) में Simple Future (will be) का प्रयोग अशुद्ध है।\n**am (हूँ):** यह Be-verb का singular रूप है जो केवल 'I' के साथ प्रयुक्त होता है, 'We' के साथ नहीं।\n**were (थे):** यह Past tense रूप है, जबकि मुख्य clause भविष्य की योजना ('shall start') को दिखा रहा है।"
+  }
+]

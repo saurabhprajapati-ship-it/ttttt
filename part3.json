@@ -1,0 +1,327 @@
+[
+  {
+    "question": "I ...... the newspaper when he came in.",
+    "options": [
+      "was reading (पढ़ रहा था)",
+      "read (पढ़ा)",
+      "have been reading (पढ़ रहा हूँ)",
+      "had read (पढ़ चुका था)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** was reading (पढ़ रहा था)\n\n**Grammar Rule:** जब भूतकाल (past) में कोई कार्य पहले से जारी (in progress) हो और उसी बीच कोई दूसरी घटना घटित हो, तो जारी रहने वाले कार्य के लिए Past Continuous Tense (was/were + V4) का प्रयोग होता है और बाद वाली घटना के लिए Simple Past Tense (V2) का प्रयोग होता है।\n\n**Example:**\nI was reading when he came in. (मैं पढ़ रहा था जब वह अंदर आया।)\n\n**Identification Trick:** वाक्य में 'when' के बाद Simple Past Tense (came) हो, तो मुख्य वाक्य में 'was/were + V4' (was reading) का प्रयोग करते हैं।\n\n**Caution:** ध्यान रखें कि यहाँ Simple Past (read) का प्रयोग नहीं होगा, क्योंकि काम उस समय खत्म नहीं हुआ था बल्कि जारी था।",
+    "elimination": "**read (पढ़ा):** यह Simple Past है, जिससे कार्य के जारी रहने का बोध नहीं होता।\n**have been reading (पढ़ रहा हूँ):** यह Present Perfect Continuous है, जो past time के context में गलत है।\n**had read (पढ़ चुका था):** यह Past Perfect है, जो यहाँ कार्य के पहले ही समाप्त होने का संकेत देता है, जबकि कार्य उस वक्त जारी था।"
+  },
+  {
+    "question": "I met him when he ...... the bridge.",
+    "options": [
+      "crossed (पार किया)",
+      "was crossing (पार कर रहा था)",
+      "had crossed (पार कर चुका था)",
+      "crosses (पार करता है)"
+    ],
+    "correctIndex": 1,
+    "ans": 1,
+    "explanation": "**Answer:** was crossing (पार कर रहा था)\n\n**Grammar Rule:** जब भूतकाल में कोई बड़ी क्रिया (longer action) चल रही हो और उसी दौरान कोई छोटी घटना (shorter action) घटे, तो बड़ी क्रिया के लिए Past Continuous Tense (was/were + V4) का प्रयोग होता है।\n\n**Example:**\nI met him when he was crossing the bridge. (मैं उससे मिला जब वह पुल पार कर रहा था।)\n\n**Identification Trick:** 'when' के साथ यदि कोई कार्य किसी क्रिया के दौरान हो रहा हो, तो 'was/were + V4' का प्रयोग करें।\n\n**Caution:** यहाँ 'crossed' (Simple Past) का प्रयोग गलत होगा क्योंकि पुल पार करने का काम खत्म नहीं हुआ था, बल्कि जारी था जब मुलाकात हुई।",
+    "elimination": "**crossed (पार किया):** यह Simple Past है, जो यह दर्शाता है कि पुल पार करने का काम पूरा हो चुका था, जो कि context के खिलाफ है।\n**had crossed (पार कर चुका था):** यह Past Perfect है, जो यह दर्शाता है कि मिलने से पहले ही पुल पार करने का काम पूरा हो गया था।\n**crosses (पार करता है):** यह Simple Present है, जो past context (met) के साथ व्याकरण के नियमों के अनुसार असंगत है।"
+  },
+  {
+    "question": "It ...... when he went out.",
+    "options": [
+      "was raining (वर्षा हो रही थी)",
+      "rained (वर्षा हुई)",
+      "had rained (वर्षा हो चुकी थी)",
+      "has been raining (वर्षा हो रही है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** was raining (वर्षा हो रही थी)\n\n**Grammar Rule:** यदि भूतकाल में कोई कार्य पहले से जारी था और उसी समय कोई दूसरा कार्य हुआ (went out), तो पहले से जारी कार्य के लिए Past Continuous Tense (was/were + V4) का प्रयोग किया जाता है।\n\n**Example:**\nIt was raining when he went out. (जब वह बाहर गया, वर्षा हो रही थी।)\n\n**Identification Trick:** वाक्य में 'when' के बाद V2 (went out) हो और दूसरा भाग पहले से चल रहे मौसम या वातावरण को दर्शाए, तो 'was/were + V4' लगाएँ।\n\n**Caution:** 'rained' (V2) का प्रयोग तब करते हैं जब दोनों काम एक के बाद एक हुए हों, लेकिन यहाँ बाहर जाने के समय वर्षा जारी थी।",
+    "elimination": "**rained (वर्षा हुई):** यह Simple Past है, जो कार्य के जारी होने के बजाय केवल घटना के होने को दर्शाता है।\n**had rained (वर्षा हो चुकी थी):** यह Past Perfect है, जो यह दर्शाता है कि बाहर जाने से पहले ही बारिश बंद हो चुकी थी।\n**has been raining (वर्षा हो रही है):** यह Present Perfect Continuous है, जो past tense (went out) के साथ नहीं आ सकता।"
+  },
+  {
+    "question": "He ...... when he was shot dead.",
+    "options": [
+      "was sleeping (सो रहा था)",
+      "slept (सोया)",
+      "has slept (सोया है)",
+      "is sleeping (सो रहा है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** was sleeping (सो रहा था)\n\n**Grammar Rule:** यदि अतीत में कोई क्रिया चल रही थी और अचानक कोई दूसरी क्रिया हुई (was shot dead), तो निरंतर चल रही क्रिया को Past Continuous Tense (was/were + V4) में लिखा जाता है।\n\n**Example:**\nHe was sleeping when he was shot dead. (वह सो रहा था जब उसे गोली मार दी गई।)\n\n**Identification Trick:** वाक्य में अचानक होने वाली घटना Simple Past (was shot dead) में है, तो पहले से चल रहा कार्य Past Continuous में होगा।\n\n**Caution:** 'slept' (Simple Past) का प्रयोग करने से यह अर्थ निकलेगा कि उसने सोने का काम पूरा किया, जो कि गोली मारने की अचानक घटना के context में सटीक नहीं बैठता।",
+    "elimination": "**slept (सोया):** यह Simple Past है, जो गोली लगने के समय कार्य के जारी रहने को नहीं दर्शाता।\n**has slept (सोया है):** यह Present Perfect है, जो कि past context (was shot dead) के साथ व्याकरण सम्मत नहीं है।\n**is sleeping (सो रहा है):** यह Present Continuous है, जो वर्तमान के कार्य को दर्शाता है, जबकि यहाँ घटना भूतकाल की है।"
+  },
+  {
+    "question": "While they danced, we ...... .",
+    "options": [
+      "sang (गाया)",
+      "were singing (गा रहे थे)",
+      "had sung (गा चुके थे)",
+      "sing (गाते हैं)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** sang (गाया)\n\n**Grammar Rule:** जब भूतकाल में दो कार्य एक ही समय पर साथ-साथ चल रहे हों, तो 'while' के साथ दोनों वाक्यों में Simple Past Tense (V2) का प्रयोग करके भी कार्य के जारी रहने का बोध कराया जा सकता है।\n\n**Example:**\nWhile they danced, we sang. (जब वे नाच रहे थे, हम गा रहे थे।)\n\n**Identification Trick:** वाक्य में 'While' के साथ Simple Past (danced) दिया हो, तो दूसरे clause में भी Simple Past (sang) का प्रयोग होता है।\n\n**Caution:** ध्यान रखें कि यहाँ Past Perfect (had sung) का प्रयोग नहीं होगा, क्योंकि दोनों कार्य एक समय पर हो रहे थे, न कि एक के बाद एक।",
+    "elimination": "**were singing (गा रहे थे):** यद्यपि यह भी जारी क्रिया को दर्शाता है, परंतु parallel structure के नियमानुसार 'While' के साथ V2 होने पर दूसरे भाग में भी V2 (sang) का प्राथमिकता से प्रयोग होता है।\n**had sung (गा चुके थे):** यह Past Perfect है, जो यह दर्शाता है कि एक काम दूसरे से पहले पूरा हो चुका था, जो कि simultaneous action के विरुद्ध है।\n**sing (गाते हैं):** यह Simple Present है, जो past context (danced) के साथ असंगत है।"
+  },
+  {
+    "question": "While she was singing, I ...... .",
+    "options": [
+      "was dancing (नाच रहा था)",
+      "danced (नाचा)",
+      "had danced (नाच चुका था)",
+      "am dancing (नाच रहा हूँ)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** was dancing (नाच रहा था)\n\n**Grammar Rule:** यदि भूतकाल में दो कार्य एक ही समय पर (simultaneously) लगातार जारी रहे हों, तो 'while' के साथ दोनों clauses में Past Continuous Tense (was/were + V4) का प्रयोग किया जाता है।\n\n**Example:**\nWhile she was singing, I was dancing. (जब वह गा रही थी, मैं नाच रहा था।)\n\n**Identification Trick:** वाक्य में 'while' के साथ यदि पहला भाग Past Continuous (was singing) में हो, तो दूसरा भाग भी सामान्यतः Past Continuous (was dancing) में ही होगा।\n\n**Caution:** 'danced' (Simple Past) का प्रयोग यहाँ कम उपयुक्त है क्योंकि 'while' दोनों कार्यों के समानांतर रूप से जारी रहने (continuous process) को इंगित करता है।",
+    "elimination": "**danced (नाचा):** यह Simple Past है, जो लगातार जारी रहने के बजाय एक पूर्ण क्रिया को दर्शाता है।\n**had danced (नाच चुका था):** यह Past Perfect है, जो गाने से पहले ही नाच समाप्त होने का संकेत देता है।\n**am dancing (नाच रहा हूँ):** यह Present Continuous है, जो past timeline (was singing) के साथ मेल नहीं खाता।"
+  },
+  {
+    "question": "While Father was reading, mother ...... .",
+    "options": [
+      "was cooking (खाना बना रही थी)",
+      "cooked (खाना बनाया)",
+      "has cooked (खाना बनाया है)",
+      "cooks (खाना बनाती है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** was cooking (खाना बना रही थी)\n\n**Grammar Rule:** जब भूतकाल में दो कार्य एक ही समय पर एक साथ लगातार हो रहे हों, तो 'while' का प्रयोग किया जाता है और दोनों ओर Past Continuous Tense (was/were + V4) लगाया जाता है।\n\n**Example:**\nWhile Father was reading, mother was cooking. (जब पिताजी पढ़ रहे थे, माँ खाना बना रही थी।)\n\n**Identification Trick:** वाक्य में 'while' लगा हो और एक तरफ Past Continuous (was reading) हो, तो दूसरी तरफ भी 'was/were + V4' लगाएँ।\n\n**Caution:** यहाँ 'cooked' (Simple Past) का प्रयोग तब होता जब माँ का खाना बनाना अचानक हुई घटना होती, पर यहाँ दोनों कार्य लंबे समय तक साथ-साथ चल रहे थे।",
+    "elimination": "**cooked (खाना बनाया):** यह Simple Past है, जो continuous parallel action के भाव को पूर्णतः व्यक्त नहीं करता।\n**has cooked (खाना बनाया है):** यह Present Perfect है, जो past tense (was reading) के साथ नहीं आ सकता।\n**cooks (खाना बनाती है):** यह Simple Present है, जो वर्तमान की आदत को दर्शाता है, न कि अतीत के किसी जारी कार्य को।"
+  },
+  {
+    "question": "While the child played, the mother ...... food.",
+    "options": [
+      "cooked (बनाया)",
+      "was cooking (बना रही थी)",
+      "had cooked (बना चुकी थी)",
+      "cooks (बनाती है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** cooked (बनाया)\n\n**Grammar Rule:** जब भूतकाल में दो कार्य एक साथ समानांतर रूप से जारी हों, तो 'while' के साथ दोनों वाक्यों में Simple Past Tense (V2) का प्रयोग करके भी उन कार्यों के जारी रहने का बोध कराया जाता है।\n\n**Example:**\nWhile the child played, the mother cooked food. (जब बच्चा खेल रहा था, माँ खाना बना रही थी।)\n\n**Identification Trick:** वाक्य में 'while' के बाद Simple Past (played) हो, तो parallel structure बनाए रखने के लिए मुख्य वाक्य में भी V2 (cooked) का प्रयोग किया जाता है।\n\n**Caution:** ध्यान रखें कि यहाँ Past Perfect (had cooked) का प्रयोग नहीं होगा, क्योंकि दोनों कार्य एक समय पर हो रहे थे।",
+    "elimination": "**was cooking (बना रही थी):** यद्यपि यह अर्थ में सही है, परंतु यदि पहला clause Simple Past (played) में हो, तो parallel structure के लिए Simple Past (cooked) को ही प्राथमिकता दी जाती है।\n**had cooked (बना चुकी थी):** यह Past Perfect है, जो यह दर्शाता है कि एक कार्य दूसरे से बहुत पहले समाप्त हो चुका था।\n**cooks (बनाती है):** यह Simple Present है, जो कि past context (played) के साथ व्याकरण सम्मत नहीं है।"
+  },
+  {
+    "question": "The patient ...... before the doctor came.",
+    "options": [
+      "had died (मर चुका था)",
+      "died (मरा)",
+      "has died (मर चुका है)",
+      "was dying (मर रहा था)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had died (मर चुका था)\n\n**Grammar Rule:** यदि भूतकाल में दो कार्य हुए हों और एक कार्य दूसरे कार्य से पहले पूरी तरह समाप्त हो गया हो, तो पहले समाप्त होने वाले कार्य के लिए Past Perfect Tense (had + V3) और बाद में होने वाले कार्य के लिए Simple Past Tense (V2) का प्रयोग होता है।\n\n**Example:**\nThe patient had died before the doctor came. (डॉक्टर के आने से पहले रोगी मर चुका था।)\n\n**Identification Trick:** वाक्य में 'before' के बाद Simple Past Tense (came) हो, तो 'before' के पहले वाले भाग में 'had + V3' (had died) का प्रयोग करते हैं।\n\n**Caution:** रोगी पहले मरा और डॉक्टर बाद में आया। इसलिए रोगी के मरने वाले भाग में केवल V2 (died) का प्रयोग गलत होगा।",
+    "elimination": "**died (मरा):** यह Simple Past है, जो यह नहीं दर्शाता कि रोगी डॉक्टर के आने से पहले ही मर चुका था।\n**has died (मर चुका है):** यह Present Perfect है, जो past time clause (came) के साथ प्रयुक्त नहीं हो सकता$. \n**was dying (मर रहा था):** यह Past Continuous है, जो कार्य के पहले पूर्ण होने के बजाय जारी रहने को दर्शाता है।"
+  },
+  {
+    "question": "I ...... school before the bell rang.",
+    "options": [
+      "had reached (पहुँच चुका था)",
+      "reached (पहुँचा)",
+      "have reached (पहुँच गया हूँ)",
+      "was reaching (पहुँच रहा था)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had reached (पहुँच चुका था)\n\n**Grammar Rule:** यदि भूतकाल में दो कार्य हुए हों, तो पहले समाप्त होने वाले कार्य के लिए Past Perfect Tense (had + V3) का प्रयोग होता है और बाद में समाप्त होने वाले कार्य के लिए Simple Past (V2) का प्रयोग होता है।\n\n**Example:**\nI had reached school before the bell rang. (घंटी बजने से पहले मैं स्कूल पहुँच चुका था।)\n\n**Identification Trick:** वाक्य में 'before' के बाद V2 (rang) दिया हो, तो 'before' के पहले 'had + V3' (had reached) आएगा।\n\n**Caution:** ध्यान रखें कि दोनों वाक्यों में Simple Past का प्रयोग तब किया जाता है जब काम तुरंत एक के बाद एक हुए हों, लेकिन यहाँ स्पष्ट रूप से 'पहले' (before) होने का बोध है।",
+    "elimination": "**reached (पहुँचा):** यह Simple Past है, जो दोनों घटनाओं के बीच समय के अंतराल (जो पहले पूरा हुआ) को स्पष्ट रूप से नहीं दर्शाता।\n**have reached (पहुँच गया हूँ):** यह Present Perfect है, जो past event (rang) के साथ व्याकरण सम्मत नहीं है।\n**was reaching (पहुँच रहा था):** यह Past Continuous है, जिससे कार्य की पूर्णता (perfection) का बोध नहीं होता।"
+  },
+  {
+    "question": "We arrived at the station after the train ...... .",
+    "options": [
+      "had left (छूट चुकी थी)",
+      "left (छूटी)",
+      "has left (छूट गई है)",
+      "was leaving (छूट रही थी)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had left (छूट चुकी थी)\n\n**Grammar Rule:** यदि भूतकाल में दो कार्य हुए हों और एक कार्य दूसरे कार्य के बाद हुआ हो, तो 'after' के बाद वाले clause में (जो कार्य पहले पूरा हुआ था) Past Perfect Tense (had + V3) का प्रयोग किया जाता है।\n\n**Example:**\nWe arrived at the station after the train had left. (ट्रेन छूटने के बाद हम स्टेशन पहुँचे।)\n\n**Identification Trick:** वाक्य में 'after' से पहले Simple Past (arrived) हो, तो 'after' के बाद हमेशा 'had + V3' (had left) का प्रयोग करें।\n\n**Caution:** 'after' के बाद Simple Past (left) का प्रयोग गलत होगा क्योंकि ट्रेन छूटने का काम हमारे स्टेशन पहुँचने से पहले पूरा हो चुका था।",
+    "elimination": "**left (छूटी):** यह Simple Past है, जो यह संकेत नहीं देता कि ट्रेन पहले ही जा चुकी थी।\n**has left (छूट गई है):** यह Present Perfect है, जो past main clause (arrived) के साथ प्रयुक्त नहीं हो सकता।\n**was leaving (छूट रही थी):** यह Past Continuous है, जो दर्शाता है कि ट्रेन उस वक्त जा रही थी जब हम पहुँचे, जबकि ट्रेन पहले ही जा चुकी थी।"
+  },
+  {
+    "question": "The crops had failed before it ...... .",
+    "options": [
+      "rained (वर्षा हुई)",
+      "had rained (वर्षा हो चुकी थी)",
+      "rains (वर्षा होती है)",
+      "was raining (वर्षा हो रही थी)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** rained (वर्षा हुई)\n\n**Grammar Rule:** जब भूतकाल में एक कार्य दूसरे से पहले पूरा हो जाता है, तो पहले समाप्त होने वाले कार्य में Past Perfect (had failed) और बाद में होने वाले कार्य में Simple Past (V2) का प्रयोग होता है।\n\n**Example:**\nThe crops had failed before it rained. (वर्षा होने से पहले फसलें नष्ट हो चुकी थीं।)\n\n**Identification Trick:** वाक्य में 'before' के पहले 'had + V3' (had failed) दिया हो, तो 'before' के बाद Simple Past (V2) यानी 'rained' का प्रयोग होता है।\n\n**Caution:** 'before' के बाद 'had rained' (Past Perfect) का प्रयोग न करें, क्योंकि वाक्य के दोनों हिस्सों में Past Perfect का एक साथ प्रयोग नहीं होता है।",
+    "elimination": "**had rained (वर्षा हो चुकी थी):** वाक्य के दोनों ओर Past Perfect का प्रयोग करना व्याकरण की दृष्टि से त्रुटिपूर्ण है।\n**rains (वर्षा होती है):** यह Simple Present है, जो कि भूतकाल की घटना (had failed) के साथ मेल नहीं खाता।\n**was raining (वर्षा हो रही थी):** यह Past Continuous है, जो यहाँ कार्य की समाप्ति के क्रम के बजाय निरंतरता को दर्शाता है, जो गलत है।"
+  },
+  {
+    "question": "I ...... already completed my work.",
+    "options": [
+      "had (था)",
+      "have (हूँ)",
+      "was (था)",
+      "did (किया)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had (था)\n\n**Grammar Rule:** कभी-कभी वाक्य में दो भाग (clauses) नहीं होते हैं, लेकिन 'already', 'before', या 'never' जैसे शब्दों के प्रयोग से यह संदर्भ (silent context) मिलता है कि कार्य किसी अन्य भूतकालिक घटना से पहले ही संपन्न हो चुका था। ऐसे वाक्यों में Past Perfect Tense (had + V3) का प्रयोग होता है।\n\n**Example:**\nI had already completed my work. (मैंने पहले ही अपना काम पूरा कर लिया था।)\n\n**Identification Trick:** सिंगल क्लॉज वाक्य में 'already' या 'never... before' लगा हो और बात बीते समय की हो, तो सहायक क्रिया 'had' का प्रयोग किया जाता है।\n\n**Caution:** ध्यान रखें कि 'already' देखकर सीधे Present Perfect (have) न लगा दें। यदि संदर्भ भूतकाल का हो, तो 'had' ही सही होगा।",
+    "elimination": "**have (हूँ):** यह Present Perfect की सहायक क्रिया है, जो वर्तमान के प्रभाव को दिखाता है, जबकि वाक्य अतीत में काम के पूरे होने का बोध करा रहा है।\n**was (था):** 'was' के बाद V3 का प्रयोग Passive Voice में होता है, जो यहाँ कर्ता (I) के सक्रिय होने के कारण गलत है।\n**did (किया):** 'did' के बाद मुख्य क्रिया का मूल रूप (V1) आता है, यहाँ V3 (completed) प्रयुक्त है।"
+  },
+  {
+    "question": "I had never been to London ...... .",
+    "options": [
+      "before (पहले)",
+      "ago (पहले)",
+      "since (से)",
+      "already (पहले ही)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** before (पहले)\n\n**Grammar Rule:** Past Perfect Tense के एकल क्लॉज वाले वाक्यों में, जहाँ कोई संदर्भ (context) भूतकाल में किसी निश्चित समय से पहले का हो, वहाँ नकारात्मक भाव में 'never... before' (पहले कभी नहीं) का प्रयोग किया जाता है।\n\n**Example:**\nI had never been to London before. (इसके पूर्व मैं कभी लंदन नहीं गया था।)\n\n**Identification Trick:** वाक्य में 'had never been' लगा हो, तो अंत में समय का संदर्भ देने के लिए 'before' का प्रयोग किया जाता है।\n\n**Caution:** 'ago' का प्रयोग केवल Simple Past Tense में किया जाता है, Past Perfect में नहीं।",
+    "elimination": "**ago (पहले):** 'ago' का प्रयोग केवल Simple Past (V2) में होता है (जैसे: I went two years ago), Past Perfect (had) में इसका प्रयोग वर्जित है।\n**since (से):** 'since' का प्रयोग समय बिंदु (point of time) दिखाने के लिए होता है, न कि 'पहले' के अर्थ में।\n**already (पहले ही):** 'already' का प्रयोग सकारात्मक वाक्यों में किया जाता है, 'never' के साथ वाक्य के अंत में 'before' अधिक उपयुक्त है।"
+  },
+  {
+    "question": "They ...... for ten years before they reached an agreement.",
+    "options": [
+      "had been fighting (लड़ रहे थे)",
+      "have been fighting (लड़ रहे हैं)",
+      "were fighting (लड़ रहे थे)",
+      "fought (लड़े)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had been fighting (लड़ रहे थे)\n\n**Grammar Rule:** जब कोई कार्य भूतकाल में किसी बिंदु से शुरू होकर कुछ समय तक जारी रहा हो और अतीत की ही किसी अन्य घटना (reached) से पहले तक चल रहा था, तो वहाँ Past Perfect Continuous Tense (had + been + V4) का प्रयोग होता है।\n\n**Example:**\nThey had been fighting for ten years. (वे दस वर्षों से लड़ रहे थे।)\n\n**Identification Trick:** वाक्य में 'for/since + समय' (for ten years) हो और साथ में अतीत की कोई घटना Simple Past (reached) में दी हो, तो 'had been + V4' का प्रयोग करें।\n\n**Caution:** ध्यान रखें कि केवल 'were fighting' (Past Continuous) का प्रयोग यहाँ त्रुटिपूर्ण होगा, क्योंकि यहाँ कार्य की अवधि (for ten years) दर्शाई गई है।",
+    "elimination": "**have been fighting (लड़ रहे हैं):** यह Present Perfect Continuous है, जो past event (reached) के साथ नहीं आ सकता।\n**were fighting (लड़ रहे थे):** 'were + V4' (Past Continuous) में 'for ten years' जैसी निश्चित अवधि का उल्लेख सामान्यतः नहीं होता।\n**fought (लड़े):** यह Simple Past है, जो कार्य के जारी रहने के बजाय एक पूर्ण क्रिया को दर्शाता है।"
+  },
+  {
+    "question": "She ...... since 2007 when she stopped performing.",
+    "options": [
+      "had been dancing (नृत्य कर रही थी)",
+      "was dancing (नृत्य कर रही थी)",
+      "has been dancing (नृत्य कर रही है)",
+      "danced (नृत्य किया)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** had been dancing (नृत्य कर रही थी)\n\n**Grammar Rule:** भूतकाल में किसी समय-बिंदु (since 2007) से शुरू होकर लगातार जारी रहने वाले और भूतकाल में ही समाप्त होने वाले कार्य को दर्शाने के लिए Past Perfect Continuous Tense (had + been + V4) का प्रयोग किया जाता है।\n\n**Example:**\nShe had been dancing since 2007. (वह 2007 से नृत्य कर रही थी।)\n\n**Identification Trick:** वाक्य में 'since + वर्ष/समय' (since 2007) के साथ अतीत की घटना (stopped) का संदर्भ हो, तो 'had been + V4' का चुनाव करें।\n\n**Caution:** 'was dancing' (Past Continuous) का प्रयोग न करें, क्योंकि 'since' के रहने पर समय की निरंतरता दिखाने के लिए Perfect Continuous रूप आवश्यक है।",
+    "elimination": "**was dancing (नृत्य कर रही थी):** यह Past Continuous है, जो समय के प्रारंभिक बिंदु (since 2007) के साथ प्रयुक्त नहीं होता।\n**has been dancing (नृत्य कर रही है):** यह Present Perfect Continuous है, जो वर्तमान तक कार्य के जारी रहने को दिखाता है, जबकि यहाँ प्रदर्शन रुक चुका है (stopped)।\n**danced (नृत्य किया):** यह Simple Past है, जो कार्य की निरंतरता और समय-बिंदु (since 2007) को व्यक्त करने में असमर्थ है।"
+  },
+  {
+    "question": "He talks as if he ...... my boss.",
+    "options": [
+      "were (हो)",
+      "was (था)",
+      "is (है)",
+      "had been (रहा था)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** were (हो)\n\n**Grammar Rule:** 'As if' या 'As though' के बाद जब कोई काल्पनिक या अवास्तविक (unreal/hypothetical) वर्तमान की स्थिति व्यक्त की जाती है, तो 'to-be' verb के रूप में subject (चाहे singular हो या plural) के साथ हमेशा 'were' का प्रयोग किया जाता है।\n\n**Example:**\nHe talks as if he were my boss. (वह ऐसे बात करता है मानो वह मेरा बॉस हो।)\n\n**Identification Trick:** वाक्य में 'as if' या 'as though' लगा हो और कोष्ठक में 'be' क्रिया हो, तो आँख बंद करके 'were' का चुनाव करें।\n\n**Caution:** ध्यान रहे कि 'he' एकवचन (singular) है, फिर भी काल्पनिक शर्त होने के कारण यहाँ 'was' या 'is' का प्रयोग सर्वथा अशुद्ध माना जाता है।",
+    "elimination": "**was (था):** सामान्य नियमों में 'he' के साथ 'was' आता है, परंतु काल्पनिक/अवास्तविक (unreal past) वाक्यों में यह गलत है।\n**is (है):** 'is' वास्तविक वर्तमान को दर्शाता है, जबकि वाक्य में केवल कल्पना (अवास्तविक स्थिति) की जा रही है।\n**had been (रहा था):** यह अतीत की किसी काल्पनिक स्थिति के लिए प्रयुक्त होता है, जबकि यहाँ वर्तमान की अवास्तविक स्थिति की तुलना हो रही है।"
+  },
+  {
+    "question": "I wish I ...... a king.",
+    "options": [
+      "were (होता)",
+      "was (था)",
+      "am (हूँ)",
+      "would be (हो जाऊँगा)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** were (होता)\n\n**Grammar Rule:** 'I wish', 'We wish', या 'If only' के बाद जब अवास्तविक इच्छा (unfulfilled desire) व्यक्त की जाती है, तो 'to-be' verb के रूप में हमेशा 'were' का प्रयोग होता है, चाहे Subject कोई भी हो (I, he, she, they, we)।\n\n**Example:**\nI wish I were a king. (काश मैं एक राजा होता।)\n\n**Identification Trick:** वाक्य की शुरुआत 'I wish' से हो और आगे इच्छा व्यक्त की गई हो, तो 'to-be' verb के लिए हमेशा 'were' का प्रयोग करें।\n\n**Caution:** सामान्यतः 'I' के साथ 'was' का प्रयोग होता है, लेकिन 'I wish' के साथ 'was' लगाना बोर्ड परीक्षाओं और मानक व्याकरण में गलत माना जाता है।",
+    "elimination": "**was (था):** यह काल्पनिक इच्छा के वाक्यों में 'were' का स्थान नहीं ले सकता।\n**am (हूँ):** यह वर्तमान की वास्तविकता को दर्शाता है, जबकि राजा होना केवल एक कल्पना है।\n**would be (हो जाऊँगा):** यह भविष्य की संभावना को दर्शाता है, जबकि 'I wish' के तुरंत बाद सीधे clause में Unreal Past की क्रिया 'were' आती है।"
+  },
+  {
+    "question": "I wish she ...... here.",
+    "options": [
+      "lived (रहती)",
+      "lives (रहती है)",
+      "was living (रह रही थी)",
+      "has lived (रही है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** lived (रहती)\n\n**Grammar Rule:** जब 'I wish' के बाद किसी मुख्य क्रिया (main verb) का प्रयोग करना हो और वर्तमान की कोई अधूरी इच्छा दर्शानी हो, तो subject चाहे singular हो या plural, हमेशा क्रिया के दूसरे रूप (V2 - Simple Past) का प्रयोग किया जाता है।\n\n**Example:**\nI wish she lived here. (काश वह यहाँ रहती।)\n\n**Identification Trick:** 'I wish' वाले वाक्य में यदि 'to-be' verb न होकर कोई main verb हो, तो उसका V2 रूप (जैसे lived, came, went) भरें।\n\n**Caution:** ध्यान रखें कि हिंदी अनुवाद में 'रहती है' जैसा भाव आता है, लेकिन अंग्रेजी में Simple Present (lives) का प्रयोग सर्वथा गलत है।",
+    "elimination": "**lives (रहती है):** यह Simple Present है, जो वर्तमान की वास्तविकता के लिए प्रयुक्त होता है, न कि अधूरी इच्छा के लिए।\n**was living (रह रही थी):** यह Continuous form है, जो इस काल्पनिक संरचना में उपयुक्त नहीं है।\n**has lived (रही है):** यह Present Perfect है, जो अधूरी काल्पनिक इच्छा व्यक्त करने में असमर्थ है।"
+  },
+  {
+    "question": "It is time we ...... playing tennis.",
+    "options": [
+      "started (शुरू कर दें)",
+      "start (शुरू करें)",
+      "should start (शुरू करना चाहिए)",
+      "are starting (शुरू कर रहे हैं)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** started (शुरू कर दें)\n\n**Grammar Rule:** 'It is time', 'It is high time', या 'It is about time' के बाद आने वाले clause में हमेशा Simple Past Tense (V2) का प्रयोग किया जाता है, भले ही इसका हिंदी अर्थ वर्तमान या भविष्य का बोध कराता हो।\n\n**Example:**\nIt is time we started playing tennis. (यह समय है कि हम टेनिस खेलना शुरू कर दें।)\n\n**Identification Trick:** वाक्य में 'It is time' या 'It is high time' के तुरंत बाद Subject (we, he, you) दिया हो, तो रिक्त स्थान में V2 रूप भरें।\n\n**Caution:** 'It is time' के बाद सीधे क्रिया आए तो 'to + V1' (It is time to start) होता है, लेकिन यदि Subject आ जाए तो केवल V2 (started) का प्रयोग होता है।",
+    "elimination": "**start (शुरू करें):** यह V1 (Simple Present) है, जो 'It is time + Subject' संरचना के नियम के विरुद्ध है।\n**should start (शुरू करना चाहिए):** हालांकि हिंदी अनुवाद में 'चाहिए' का भाव आता है, पर व्याकरण के नियमानुसार यहाँ modal verb 'should' का प्रयोग अमान्य है।\n**are starting (शुरू कर रहे हैं):** यह Present Continuous है, जो इस विशेष संरचना में सर्वथा गलत है।"
+  },
+  {
+    "question": "I ...... to Patna tomorrow.",
+    "options": [
+      "shall go (जाऊँगा)",
+      "go (जाता हूँ)",
+      "went (गया)",
+      "shall be going (जाता रहूँगा)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** shall go (जाऊँगा)\n\n**Grammar Rule:** भविष्य में सामान्य रूप से होने वाले किसी कार्य-व्यापार को व्यक्त करने के लिए Simple Future Tense (shall/will + V1) का प्रयोग किया जाता है। प्रथम पुरुष (I/We) के साथ सामान्यतः 'shall' का प्रयोग होता है।\n\n**Example:**\nI shall go to Patna tomorrow. (मैं कल पटना जाऊँगा।)\n\n**Identification Trick:** वाक्य में भविष्य बताने वाले शब्द जैसे 'tomorrow', 'next week', 'next month' हों, तो 'shall/will + V1' का प्रयोग करें।\n\n**Caution:** यद्यपि आधुनिक अंग्रेजी में 'I' के साथ 'will' का भी प्रयोग होता है, परंतु व्याकरणिक नियमों और विकल्पों में 'shall' को प्रथम पुरुष (I/We) के साथ प्राथमिकता दी जाती है।",
+    "elimination": "**go (जाता हूँ):** यह Simple Present है, जो सामान्यतः वर्तमान की आदत को दर्शाता है।\n**went (गया):** यह Simple Past है, जो भूतकाल के कार्य को दर्शाता है और 'tomorrow' के साथ नहीं आ सकता।\n**shall be going (जाता रहूँगा):** यह Future Continuous है, जो किसी कार्य के भविष्य में जारी रहने को दर्शाता है, न कि सामान्य घटना को।"
+  },
+  {
+    "question": "My father ...... seventy next month.",
+    "options": [
+      "will be (होंगे)",
+      "is (हैं)",
+      "was (थे)",
+      "has been (रहे हैं)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** will be (होंगे)\n\n**Grammar Rule:** किसी ऐसे तथ्य या अवस्था को बताने के लिए जो भविष्य में स्वतः घटित होगी (जैसे उम्र या समय), Simple Future Tense (shall/will + V1) का प्रयोग किया जाता है। 'be' यहाँ मुख्य क्रिया (V1) के रूप में प्रयुक्त है।\n\n**Example:**\nMy father will be seventy next month. (मेरे पिताजी अगले महीने सत्तर वर्ष के होंगे।)\n\n**Identification Trick:** वाक्य में 'next month', 'next year' के साथ किसी भावी अवस्था/उम्र का बोध हो, तो 'will/shall + be' का प्रयोग करें।\n\n**Caution:** ध्यान रखें कि यहाँ 'is' (Present Tense) का प्रयोग नहीं होगा, क्योंकि अगले महीने की बात की जा रही है जो अभी आया नहीं है।",
+    "elimination": "**is (हैं):** यह वर्तमान काल की क्रिया है, जो भविष्य के उम्र से जुड़े तथ्य के लिए अनुपयुक्त है।\n**was (थे):** यह भूतकाल की क्रिया है, जो 'next month' के विपरीत अतीत की स्थिति को दर्शाती है।\n**has been (रहे हैं):** यह Present Perfect है, जो किसी कार्य के अतीत से वर्तमान तक जारी रहने को दिखाता है।"
+  },
+  {
+    "question": "He ...... when we arrive.",
+    "options": [
+      "will be sleeping (सो रहा होगा)",
+      "sleeps (सोता है)",
+      "slept (सोया)",
+      "will sleep (सोएगा)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** will be sleeping (सो रहा होगा)\n\n**Grammar Rule:** भविष्य में किसी खास समय पर यदि कोई कार्य जारी रहने की संभावना हो, तो वहाँ Future Continuous Tense (shall/will + be + V4) का प्रयोग किया जाता है।\n\n**Example:**\nHe will be sleeping then / when we arrive. (वह सो रहा होगा जब हम पहुँचेंगे।)\n\n**Identification Trick:** वाक्य में यदि भविष्य की दो घटनाओं का जिक्र हो, जहाँ एक कार्य (sleeping) पहले से जारी रहने का संकेत दे जब दूसरा कार्य (arrive) हो, तो Continuous रूप 'will be + V4' लगाएँ।\n\n**Caution:** 'will sleep' (Simple Future) का प्रयोग तब होता जब हमारे पहुँचने के बाद वह सोता, लेकिन यहाँ वह पहले से ही सो रहा होगा।",
+    "elimination": "**sleeps (सोता है):** यह Simple Present है, जो मुख्य क्लॉज में भविष्य की निरंतरता को व्यक्त नहीं कर सकता।\n**slept (सोया):** यह Simple Past है, जो कि भविष्य के संदर्भ (arrive) के साथ पूर्णतः असंगत है।\n**will sleep (सोएगा):** यह सामान्य भविष्य की घटना को दर्शाता है, न कि उस समय जारी रहने वाले कार्य को।"
+  },
+  {
+    "question": "He ...... by ten o'clock.",
+    "options": [
+      "will have come (आ चुका होगा)",
+      "will come (आएगा)",
+      "came (आया)",
+      "has come (आया है)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** will have come (आ चुका होगा)\n\n**Grammar Rule:** भविष्य में किसी निर्धारित समय (point of time) तक किसी कार्य के पूर्ण रूप से समाप्त हो चुके रहने की स्थिति को दर्शाने के लिए Future Perfect Tense (shall/will + have + V3) का प्रयोग किया जाता है।\n\n**Example:**\nHe will have come by ten o'clock. (वह दस बजे तक आ चुका होगा।)\n\n**Identification Trick:** वाक्य में 'by + Time' (जैसे by ten o'clock, by next month) लगा हो, तो हमेशा 'will/shall + have + V3' (Future Perfect) का चुनाव करें।\n\n**Caution:** 'by ten o'clock' होने पर Simple Future (will come) का प्रयोग गलत माना जाता है क्योंकि यहाँ समय सीमा तक कार्य की पूर्णता (completion) पर जोर है।",
+    "elimination": "**will come (आएगा):** यह Simple Future है, जो समय सीमा (by...) के भीतर कार्य की पूर्णता को नहीं दर्शाता।\n**came (आया):** यह Simple Past है, जो अतीत की घटना को बताता है, भविष्य की नहीं।\n**has come (आया है):** यह Present Perfect है, जो वर्तमान समय की पूर्णता को दिखाता है।"
+  },
+  {
+    "question": "I ...... the job by that time.",
+    "options": [
+      "shall have finished (समाप्त कर चुका हूँगा)",
+      "shall finish (समाप्त करूँगा)",
+      "finished (समाप्त किया)",
+      "shall be finishing (समाप्त कर रहा हूँगा)"
+    ],
+    "correctIndex": 0,
+    "ans": 0,
+    "explanation": "**Answer:** shall have finished (समाप्त कर चुका हूँगा)\n\n**Grammar Rule:** जब भविष्य में किसी निश्चित समय (जैसे by that time, by next week) तक किसी कार्य के समाप्त हो जाने की उम्मीद की जाती है, तो Future Perfect Tense (shall/will + have + V3) का प्रयोग किया जाता है। 'I' के साथ 'shall have' का प्रयोग मानक है।\n\n**Example:**\nI shall have finished the job by that time. (मैं उस समय तक काम समाप्त कर चुका हूँगा।)\n\n**Identification Trick:** वाक्य में 'by that time' (उस समय तक) लगा हो, जो कार्य की पूर्णता की सीमा तय करता है, तो 'shall/will + have + V3' लगाएँ।\n\n**Caution:** 'by' सूचक शब्द के रहने पर Future Continuous या Simple Future का प्रयोग न करें, क्योंकि वे कार्य की पूर्णता को व्यक्त नहीं करते।",
+    "elimination": "**shall finish (समाप्त करूँगा):** यह Simple Future है, जो भविष्य के सामान्य कार्य को बताता है, समय सीमा तक काम पूरा होने को नहीं।\n**finished (समाप्त किया):** यह Simple Past है, जो बीते हुए समय की घटना को दर्शाता है।\n**shall be finishing (समाप्त कर रहा हूँगा):** यह Future Continuous है, जो उस समय कार्य के जारी रहने का संकेत देता है, न कि उसकी पूर्णता का।"
+  }
+]

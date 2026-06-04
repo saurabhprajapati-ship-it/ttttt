@@ -1,0 +1,302 @@
+[
+  {
+    "q": "Ram cannot write the exam because he _______ his pen.",
+    "options": [
+      "has lost (खो दिया है)",
+      "lost (खोया था)",
+      "is losing (खो रहा है)",
+      "has been losing (खोता आ रहा है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has lost (खो दिया है)\n\n**Grammar Rule:** जब कोई काम भूतकाल (past) में पूरा हुआ हो, लेकिन उसका प्रभाव वर्तमान (present) में साफ दिख रहा हो, तो Present Perfect Tense (has/have + V3) का प्रयोग किया जाता है। यहाँ कलम खोने का असर यह है कि राम अभी परीक्षा नहीं दे पा रहा है।\n\n**Example:**\nRam cannot write the exam because he has lost his pen. (राम परीक्षा नहीं लिख सकता क्योंकि उसने अपनी कलम खो दी है।)\n\n**Identification Trick:** वाक्य में present relevance (जैसे 'cannot write' या 'has no pen now') दिखने पर Present Perfect (has/have + V3) का प्रयोग करें।\n\n**Caution:** यदि वाक्य में भूतकाल का कोई निश्चित समय (जैसे 'yesterday', 'ago') दिया होता, तो Simple Past (lost) का प्रयोग किया जाता।",
+    "elimination": "**lost (खोया था):** यह Simple Past है। इसका प्रयोग तब होता जब कोई Past Time Marker (जैसे 'yesterday', 'ago') दिया होता, पर यहाँ वर्तमान प्रभाव महत्वपूर्ण है।\n\n**is losing (खो रहा है):** यह Present Continuous Tense है। इसका मतलब है कि वह इस समय कलम खो रहा है, जो कि तार्किक रूप से गलत है।\n\n**has been losing (खोता आ रहा है):** यह Present Perfect Continuous Tense है। इसका मतलब होगा कि वह काफी समय से कलम खोता आ रहा है, जो कि यहाँ अनुचित है।"
+  },
+  {
+    "q": "The classroom looks shiny and clean because the students _______ it.",
+    "options": [
+      "have washed (साफ़ कर दिया है)",
+      "washed (साफ़ किया)",
+      "wash (साफ़ करते हैं)",
+      "are washing (साफ़ कर रहे हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have washed (साफ़ कर दिया है)\n\n**Grammar Rule:** जब कोई कार्य अतीत में समाप्त हो चुका हो, लेकिन उसका परिणाम या असर वर्तमान में स्पष्ट रूप से दिखाई दे रहा हो (क्लासरूम का चमकदार और साफ़ दिखना), तो Present Perfect Tense (has/have + V3) का प्रयोग होता है।\n\n**Example:**\nThe classroom looks shiny and clean because the students have washed it. (क्लासरूम चमकदार और साफ़ दिख रहा है क्योंकि छात्रों ने इसे धोया है।)\n\n**Identification Trick:** वाक्य में परिणाम वर्तमान में दिखे (जैसे 'looks shiny', 'is clean') तो Present Perfect (has/have + V3) लगाएँ।\n\n**Caution:** Simple Present (wash) रोज़ की आदत को दिखाता है, वर्तमान प्रभाव या परिणाम को नहीं।",
+    "elimination": "**washed (साफ़ किया):** यह Simple Past Tense है। यह केवल अतीत की क्रिया को बताता है, पर इसका वर्तमान परिणाम से संबंध दिखाने के लिए Present Perfect अधिक सही है।\n\n**wash (साफ़ करते हैं):** यह Simple Present Tense है। यह छात्रों की रोज़ की आदत को दिखाता है, न कि अभी-अभी हुए काम के परिणाम को।\n\n**are washing (साफ़ कर रहे हैं):** यह Present Continuous Tense है। इसका मतलब है कि धोने का काम अभी चल रहा है, लेकिन वाक्य के अनुसार कमरा पहले ही साफ़ हो चुका है।"
+  },
+  {
+    "q": "He cannot play the football match today because he _______ his leg.",
+    "options": [
+      "has broken (तोड़ लिया है)",
+      "broke (तोड़ा)",
+      "breaks (तोड़ता है)",
+      "is breaking (तोड़ रहा है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has broken (तोड़ लिया है)\n\n**Grammar Rule:** भूतकाल में संपन्न हुए किसी कार्य का प्रभाव जब वर्तमान में बना रहता है (जैसे पैर टूटने के कारण आज मैच न खेल पाना), तो Present Perfect Tense (has/have + V3) का प्रयोग होता है।\n\n**Example:**\nHe cannot play the football match today because he has broken his leg. (वह आज फुटबॉल मैच नहीं खेल सकता क्योंकि उसने अपना पैर तोड़ लिया है।)\n\n**Identification Trick:** वाक्य में असमर्थता (जैसे 'cannot play today') वर्तमान प्रभाव को दर्शाती है, इसलिए Present Perfect लगाएँ।\n\n**Caution:** 'He broke his leg' (Simple Past) का प्रयोग केवल तब होता जब पैर टूटने की पुरानी घटना बताई जा रही हो, जिसका वर्तमान मैच से संबंध न हो।",
+    "elimination": "**broke (तोड़ा):** यह Simple Past Tense है। यह केवल अतीत की घटना बताता है, वर्तमान संबंध नहीं दिखाता।\n\n**breaks (तोड़ता है):** यह Simple Present Tense है। इसका अर्थ होगा कि पैर तोड़ करना उसकी नियमित आदत है, जो कि पूरी तरह हास्यास्पद है।\n\n**is breaking (तोड़ रहा है):** यह Present Continuous Tense है। इसका मतलब है कि वह इस समय पैर तोड़ रहा है, जो कि यहाँ अनुचित है।"
+  },
+  {
+    "q": "Don't buy any bread; I _______ some already.",
+    "options": [
+      "have bought (खरीद लिया है)",
+      "bought (खरीदा)",
+      "will buy (खरीदूँगा)",
+      "am buying (खरीद रहा हूँ)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have bought (खरीद लिया है)\n\n**Grammar Rule:** Adverb 'already' (पहले ही) का प्रयोग यह बताने के लिए किया जाता है कि कोई काम वर्तमान समय से पहले ही पूरा हो चुका है। इसके साथ सामान्यतः Present Perfect Tense (has/have + V3) का प्रयोग होता है।\n\n**Example:**\nDon't buy any bread; I have bought some already. (ब्रेड मत खरीदो; मैंने पहले ही कुछ खरीद लिया है।)\n\n**Identification Trick:** वाक्य में 'already' शब्द का होना Present Perfect Tense का स्पष्ट सूचक है।\n\n**Caution:** 'already' का प्रयोग भविष्य काल (will buy) के साथ नहीं किया जाता क्योंकि काम हो चुका है।",
+    "elimination": "**bought (खरीदा):** 'already' के साथ Present Perfect (have bought) का प्रयोग अधिक उपयुक्त है क्योंकि ब्रेड अभी भी मौजूद है (वर्तमान प्रासंगिकता)।\n\n**will buy (खरीदूँगा):** Future Tense का प्रयोग गलत है क्योंकि 'already' का अर्थ है कि काम पहले ही पूरा हो चुका है।\n\n**am buying (खरीद रहा हूँ):** Present Continuous Tense का प्रयोग गलत है क्योंकि काम जारी नहीं है, बल्कि समाप्त हो चुका है।"
+  },
+  {
+    "q": "The postman _______ yet, so we have to wait.",
+    "options": [
+      "has not arrived (नहीं पहुँचा है)",
+      "did not arrive (नहीं पहुँचा)",
+      "does not arrive (नहीं पहुँचता है)",
+      "is not arriving (नहीं पहुँच रहा है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has not arrived (नहीं पहुँचा है)\n\n**Grammar Rule:** 'Yet' (अभी तक) का प्रयोग नकारात्मक (negative) वाक्यों में Present Perfect Tense के साथ किया जाता है, यह दर्शाने के लिए कि कोई कार्य वर्तमान क्षण तक घटित नहीं हुआ है।\n\n**Example:**\nThe postman has not arrived yet. (डाकिया अभी तक नहीं आया है।)\n\n**Identification Trick:** वाक्य में नकारात्मक भाव और अंत में 'yet' होने पर Present Perfect (has/have + not + V3) चुनें।\n\n**Caution:** 'yet' के साथ Past Indefinite Tense (did not arrive) का प्रयोग अशुद्ध माना जाता है।",
+    "elimination": "**did not arrive (नहीं पहुँचा):** Simple Past Tense का प्रयोग 'yet' के साथ करना गलत है क्योंकि 'yet' वर्तमान समय को जोड़ता है।\n\n**does not arrive (नहीं पहुँचता है):** Simple Present Tense नियमित आदत को बताता है, किसी विशेष वर्तमान स्थिति को नहीं।\n\n**is not arriving (नहीं पहुँच रहा है):** Present Continuous Tense का प्रयोग यहाँ अनुचित है क्योंकि 'yet' क्रिया की पूर्णता की कमी पर बल देता है।"
+  },
+  {
+    "q": "The train _______ just _______ at the station.",
+    "options": [
+      "has, arrived (पहुँची है)",
+      "did, arrive (पहुँची थी)",
+      "is, arriving (पहुँच रही है)",
+      "will, arrive (पहुँचेगी)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has, arrived (पहुँची है)\n\n**Grammar Rule:** 'Just' (अभी-अभी) का प्रयोग Present Perfect Tense में तुरंत समाप्त हुए कार्य को दर्शाने के लिए helping verb (has/have) और main verb (V3) के बीच किया जाता है।\n\n**Example:**\nThe train has just arrived at the station. (ट्रेन अभी-अभी स्टेशन पर पहुँची है।)\n\n**Identification Trick:** वाक्य में 'just' का प्रयोग Present Perfect (has/have + V3) के ढांचे की पहचान है।\n\n**Caution:** 'just' के साथ Simple Past (arrived) का प्रयोग ब्रिटिश व्याकरण में अशुद्ध माना जाता है।",
+    "elimination": "**did, arrive (पहुँची थी):** Simple Past Tense का प्रयोग 'just' के साथ सामान्यतः नहीं होता क्योंकि यह तत्काल वर्तमान से जुड़े कार्य को दिखाता है।\n\n**is, arriving (पहुँच रही है):** Present Continuous Tense का प्रयोग 'just' के साथ नहीं होता क्योंकि 'just' काम के समाप्त होने का संकेत देता है।\n\n**will, arrive (पहुँचेगी):** 'just' का प्रयोग हो चुके काम के लिए होता है, भविष्य में होने वाले काम के लिए नहीं।"
+  },
+  {
+    "q": "I _______ five chapters of this book so far.",
+    "options": [
+      "have read (पढ़ लिया है)",
+      "read (पड़ा)",
+      "readed (गलत रूप)",
+      "am reading (पढ़ रहा हूँ)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have read (पढ़ लिया है)\n\n**Grammar Rule:** 'So far' (अब तक) का प्रयोग Present Perfect Tense के साथ किया जाता है, जो यह दर्शाता है कि अतीत से लेकर वर्तमान समय तक कोई काम कितनी बार या कितना हुआ है।\n\n**Example:**\nI have read five chapters of this book so far. (मैंने अब तक इस पुस्तक के पाँच अध्याय पढ़ लिए हैं।)\n\n**Identification Trick:** वाक्य में 'so far' या 'up to now' देखने पर Present Perfect (has/have + V3) का प्रयोग करें।\n\n**Caution:** 'read' क्रिया के तीनों रूपों की स्पेलिंग (read-read-read) समान होती है, पर उच्चारण बदलता है। 'readed' जैसी कोई स्पेलिंग नहीं होती।",
+    "elimination": "**read (पड़ा):** यह Simple Past Tense (V2) है, जिसका प्रयोग 'so far' के साथ व्याकरणिक रूप से सही नहीं माना जाता।\n\n**readed (गलत रूप):** अंग्रेजी व्याकरण में 'readed' नाम का कोई शब्द नहीं होता, 'read' का V3 रूप 'read' ही रहता है।\n\n**am reading (पढ़ रहा हूँ):** यह Present Continuous Tense है, जो जारी कार्य बताता है, पर यहाँ पाँच अध्यायों के पूरे हो चुके संचयी कार्य की बात है।"
+  },
+  {
+    "q": "She _______ a new bicycle yesterday.",
+    "options": [
+      "bought (खरीदा)",
+      "has bought (खरीदा है)",
+      "buys (खरीदती है)",
+      "is buying (खरीद रही है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** bought (खरीदा)\n\n**Grammar Rule:** यदि वाक्य में अतीत का कोई निश्चित समय सूचक शब्द (Past Time Marker) जैसे 'yesterday', 'ago', 'last night' आदि दिया हो, तो केवल Simple Past Tense (V2) का प्रयोग किया जाता है।\n\n**Example:**\nShe bought a new bicycle yesterday. (उसने कल एक नई साइकिल खरीदी।)\n\n**Identification Trick:** वाक्य में 'yesterday' देखते ही क्रिया का दूसरा रूप (V2) चुनें।\n\n**Caution:** 'has bought yesterday' लिखना बोर्ड परीक्षा के अनुसार पूर्णतः अशुद्ध है।",
+    "elimination": "**has bought (खरीदा है):** Present Perfect Tense का प्रयोग 'yesterday' जैसे भूतकालिक समय सूचक शब्दों के साथ वर्जित है।\n\n**buys (खरीदती है):** यह Simple Present Tense है जो रोज़ की आदत बताता है, बीते हुए कल की घटना को नहीं।\n\n**is buying (खरीद रही है):** यह Present Continuous Tense है, जो अभी चल रहे काम को दिखाता है, न कि कल हुए काम को।"
+  },
+  {
+    "q": "We _______ the station two hours ago.",
+    "options": [
+      "reached (पहुँचे)",
+      "have reached (पहुँचे हैं)",
+      "reach (पहुँचते हैं)",
+      "were reaching (पहुँच रहे थे)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** reached (पहुँचे)\n\n**Grammar Rule:** 'Ago' (पहले) शब्द हमेशा Simple Past Tense (V2) के प्रयोग की माँग करता है। इसका प्रयोग Present Perfect के साथ कभी नहीं किया जाता।\n\n**Example:**\nWe reached the station two hours ago. (हम दो घंटे पहले स्टेशन पहुँचे।)\n\n**Identification Trick:** वाक्य के अंत में 'ago' (जैसे 'hours ago', 'days ago') दिखने पर Simple Past (V2) क्रिया लगाएँ।\n\n**Caution:** 'have reached two hours ago' लिखना पूर्णतः गलत होगा।",
+    "elimination": "**have reached (पहुँचे हैं):** Present Perfect का प्रयोग 'ago' के साथ अशुद्ध है क्योंकि 'ago' अतीत के एक निश्चित समय बिंदु की ओर इशारा करता है।\n\n**reach (पहुँचते हैं):** यह Simple Present Tense है, जो वर्तमान की आदत को दिखाता है, न कि दो घंटे पहले की क्रिया को।\n\n**were reaching (पहुँच रहे थे):** यह Past Continuous Tense है, जो दिखाता है कि कार्य चल रहा था, जबकि पहुँचने का कार्य दो घंटे पहले समाप्त हो चुका है।"
+  },
+  {
+    "q": "My grandfather _______ this house in 1950.",
+    "options": [
+      "built (बनाया)",
+      "has built (बनाया है)",
+      "builds (बनाता है)",
+      "was building (बना रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** built (बनाया)\n\n**Grammar Rule:** जब वाक्य में कोई विशिष्ट बीता हुआ वर्ष (जैसे 'in 1950', 'in 1947', 'in 2010') दिया गया हो, तो क्रिया हमेशा Simple Past Tense (V2) में होती है।\n\n**Example:**\nMy grandfather built this house in 1950. (मेरे दादाजी ने यह घर 1950 में बनाया था।)\n\n**Identification Trick:** 'in + बीता हुआ वर्ष' देखने पर सीधे Simple Past (V2 - built) का प्रयोग करें।\n\n**Caution:** ऐसे वाक्यों में Present Perfect (has built) का प्रयोग व्याकरण के अनुसार गलत माना जाता है।",
+    "elimination": "**has built (बनाया है):** Present Perfect Tense का प्रयोग किसी निश्चित ऐतिहासिक वर्ष (जैसे 1950) के साथ नहीं किया जा सकता।\n\n**builds (बनाता है):** यह Simple Present Tense है, जो वर्तमान आदत बताता है, 1950 में हुए काम को नहीं।\n\n**was building (बना रहा था):** यह Past Continuous Tense है, जो दिखाता है कि काम चल रहा था, लेकिन यहाँ 1950 में काम के पूरा होने की बात हो रही है।"
+  },
+  {
+    "q": "It _______ since last night, and the streets are flooded.",
+    "options": [
+      "has been raining (बारिश होती आ रही है)",
+      "is raining (बारिश हो रही है)",
+      "rained (बारिश हुई)",
+      "rains (बारिश होती है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has been raining (बारिश होती आ रही है)\n\n**Grammar Rule:** जब कोई कार्य भूतकाल में प्रारंभ हुआ हो (कल रात से) और वर्तमान में भी जारी रहे, तथा उसका प्रभाव भी वर्तमान में दिखे (सड़कें भरी हैं), तो Present Perfect Continuous Tense (has/have + been + V4) का प्रयोग होता है।\n\n**Example:**\nIt has been raining since last night. (कल रात से बारिश हो रही है।)\n\n**Identification Trick:** वाक्य में 'since last night' और वर्तमान परिणाम ('streets are flooded') दोनों Present Perfect Continuous का संकेत हैं।\n\n**Caution:** 'since last night' के साथ साधारण Present Continuous (is raining) का प्रयोग पूर्णतः अशुद्ध है।",
+    "elimination": "**is raining (बारिश हो रही है):** Present Continuous Tense के साथ 'since/for + time' का प्रयोग अशुद्ध माना जाता है।\n\n**rained (बारिश हुई):** Simple Past Tense केवल अतीत की समाप्त क्रिया को दिखाता है, पर यहाँ बारिश अभी भी जारी रहने का संकेत है।\n\n**rains (बारिश होती है):** Simple Present Tense वर्षा की आदत या सामान्य घटना बताता है, कल रात से शुरू हुई विशेष क्रिया को नहीं।"
+  },
+  {
+    "q": "They _______ in this factory for ten years.",
+    "options": [
+      "have been working (काम करते आ रहे हैं)",
+      "are working (काम कर रहे हैं)",
+      "worked (काम किया)",
+      "work (काम करते हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have been working (काम करते आ रहे हैं)\n\n**Grammar Rule:** कोई कार्य जो भूतकाल में शुरू हुआ और वर्तमान में भी लगातार जारी है (10 वर्षों से काम कर रहे हैं), उसे दर्शाने के लिए Present Perfect Continuous Tense (have been + V4) का प्रयोग किया जाता है।\n\n**Example:**\nThey have been working in this factory for ten years. (वे लोग दस वर्षों से इस कारखाने में काम कर रहे हैं।)\n\n**Identification Trick:** वाक्य में 'for ten years' (समय की अवधि) होने पर Present Perfect Continuous चुनें।\n\n**Caution:** 'are working for ten years' लिखना व्याकरण की दृष्टि से त्रुटिपूर्ण है।",
+    "elimination": "**are working (काम कर रहे हैं):** Present Continuous Tense के साथ समय की अवधि 'for ten years' का प्रयोग अमान्य है।\n\n**worked (काम किया):** Simple Past Tense का अर्थ होगा कि उन्होंने 10 साल काम किया और अब वे वहाँ काम नहीं करते हैं, जो कि इस संदर्भ में उपयुक्त नहीं है।\n\n**work (काम करते हैं):** Simple Present Tense स्थायी स्वभाव बताता है, समय की अवधि (for ten years) के साथ इसका प्रयोग नहीं होता।"
+  },
+  {
+    "q": "I have been waiting for you _______ 9 o'clock.",
+    "options": [
+      "since (से)",
+      "for (से)",
+      "from (से)",
+      "until (तक)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** since (से)\n\n**Grammar Rule:** 'Since' का प्रयोग निश्चित समय बिंदु (Point of Time) के लिए किया जाता है, जहाँ से कोई कार्य शुरू हुआ हो (जैसे: 9 o'clock, Monday, morning, childhood)।\n\n**Example:**\nI have been waiting for you since 9 o'clock. (मैं 9 बजे से तुम्हारा इंतज़ार कर रहा हूँ।)\n\n**Identification Trick:** रिक्त स्थान के बाद यदि घड़ी का समय (जैसे '9 o'clock', '5 p.m.') दिया हो, तो 'since' लगाएँ।\n\n**Caution:** 'For' का प्रयोग कुल समय अवधि (जैसे 'for two hours') के लिए होता है, निश्चित शुरुआती बिंदु के लिए नहीं।",
+    "elimination": "**for (से):** For का प्रयोग समय की अवधि (Period of Time) के साथ होता है, न कि घड़ी के निश्चित समय बिंदु (9 o'clock) के साथ।\n\n**from (से):** 'From' का प्रयोग Present Perfect Tense में समय बिंदु दर्शाने के लिए 'since' की जगह नहीं किया जाता।\n\n**until (तक):** Until समय सीमा (deadline) को दिखाता है, Perfect Aspect में शुरुआती बिंदु दर्शाने के लिए 'since' ही सही है।"
+  },
+  {
+    "q": "She has been studying English _______ many days.",
+    "options": [
+      "for (से)",
+      "since (से)",
+      "from (से)",
+      "during (के दौरान)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** for (से)\n\n**Grammar Rule:** 'For' का प्रयोग समय की कुल अवधि (Period of Time) को दर्शाने के लिए किया जाता है (जैसे: many days, ten minutes, six months, a long time)।\n\n**Example:**\nShe has been studying English for many days. (वह कई दिनों से अंग्रेजी पढ़ रही है।)\n\n**Identification Trick:** रिक्त स्थान के बाद यदि समय की कुल गिनती या अनिश्चित अवधि (जैसे 'many days', 'several years') दी हो, तो 'for' चुनें।\n\n**Caution:** 'since many days' लिखना सर्वथा अशुद्ध है क्योंकि 'many days' कोई निश्चित दिन या तिथि नहीं है।",
+    "elimination": "**since (से):** Since का प्रयोग निश्चित शुरुआत के बिंदु (Point of Time, जैसे 'since Monday') के लिए होता है, न कि दिनों की कुल अवधि के लिए।\n\n**from (से):** From का प्रयोग Perfect continuous में समय अवधि दर्शाने के लिए नहीं होता।\n\n**during (के दौरान):** During का अर्थ 'के दौरान' होता है, जो यहाँ निरंतरता दर्शाने के लिए सही नहीं है।"
+  },
+  {
+    "q": "Ram has been living in Patna _______ his childhood.",
+    "options": [
+      "since (से)",
+      "for (से)",
+      "from (से)",
+      "in (में)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** since (से)\n\n**Grammar Rule:** जीवन की अवस्थाएँ (जैसे childhood, youth, birth, old age) निश्चित समय बिंदु (Point of Time) मानी जाती हैं, इसलिए इनके साथ 'since' का प्रयोग होता है।\n\n**Example:**\nRam has been living in Patna since his childhood. (राम अपने बचपन से पटना में रह रहा है।)\n\n**Identification Trick:** 'childhood' या 'birth' जैसे जीवन के चरणों से पहले हमेशा 'since' का प्रयोग करें।\n\n**Caution:** 'for his childhood' लिखना व्याकरण के अनुसार गलत है क्योंकि बचपन एक अवस्था का बिंदु है, कोई गिने जाने वाले वर्ष नहीं।",
+    "elimination": "**for (से):** For का प्रयोग गिने जाने वाले समय (Period of Time) के लिए होता है, अवस्था के लिए नहीं।\n\n**from (से):** Present Perfect Tense में शुरुआती समय बिंदु के लिए 'since' का प्रयोग मानक है, 'from' का नहीं।\n\n**in (में):** 'in childhood' का अर्थ 'बचपन में' होता, पर यहाँ Present Perfect Continuous में 'बचपन से अब तक' का भाव है।"
+  },
+  {
+    "q": "She _______ me since we were school friends.",
+    "options": [
+      "has known (जाना है/जानती है)",
+      "has been knowing (जानती आ रही है)",
+      "is knowing (जान रही है)",
+      "knows (जानती है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has known (जाना है/जानती है)\n\n**Grammar Rule:** 'Know' (जानना) एक Stative Verb है जो ज्ञान या मानसिक स्थिति को दर्शाती है। Stative Verbs का प्रयोग कभी भी Continuous या Perfect Continuous Tense में नहीं किया जाता। यदि कोई स्थिति भूतकाल से अब तक जारी है, तो Present Perfect (has/have + V3) का प्रयोग करते हैं।\n\n**Example:**\nShe has known me since we were school friends. (वह मुझे तब से जानती है जब हम स्कूल के दोस्त थे।)\n\n**Identification Trick:** 'Know' क्रिया के साथ since/for आने पर हमेशा Present Perfect (has/have known) चुनें, न कि 'been knowing'।\n\n**Caution:** 'She has been knowing me...' लिखना अंग्रेजी व्याकरण में एक गंभीर अशुद्धि है।",
+    "elimination": "**has been knowing (जानती आ रही है):** 'know' एक stative verb है, इसका continuous/progressive रूप में प्रयोग पूरी तरह वर्जित है।\n\n**is knowing (जान रही है):** Present Continuous में 'know' का प्रयोग अशुद्ध माना जाता है।\n\n**knows (जानती है):** 'since we were school friends' के कारण वाक्य में समय सीमा का बोध है, जिसके लिए Simple Present अनुपयुक्त है।"
+  },
+  {
+    "q": "We _______ this car for ten years, and it still runs well.",
+    "options": [
+      "have had (रखा है/पास है)",
+      "have been having (पास होता आ रहा है)",
+      "are having (पास है)",
+      "have (पास है)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** have had (रखा है/पास है)\n\n**Grammar Rule:** जब 'have' का प्रयोग मालिकाना हक (possession) दर्शाने के लिए किया जाता है, तो यह एक Stative Verb होती है। Stative Verb के रूप में 'have' का प्रयोग continuous tense में नहीं होता। अतः 'for ten years' के साथ Present Perfect (have + V3 of have, जो 'had' है $Rightarrow$ have had) का प्रयोग होगा।\n\n**Example:**\nWe have had this car for ten years. (हमारे पास यह कार दस वर्षों से है।)\n\n**Identification Trick:** अधिकार दर्शाने वाली क्रिया 'have' के साथ for/since हो, तो 'have/has + had' (Present Perfect) लगाएँ।\n\n**Caution:** 'are having' का प्रयोग खाने-पीने या मजे करने के लिए हो सकता है (जैसे: 'having dinner', 'having fun'), लेकिन मालिकाना हक के लिए नहीं।",
+    "elimination": "**have been having (पास होता आ रहा है):** मालिकाना हक दर्शाने के लिए 'have' का continuous aspect में प्रयोग करना व्याकरणिक रूप से गलत है।\n\n**are having (पास है):** Present Continuous में कार रखने (possess करने) के अर्थ में 'have' का प्रयोग नहीं होता।\n\n**have (पास है):** 'for ten years' समय अवधि के साथ Simple Present 'have' का प्रयोग अधूरी जानकारी देता है।"
+  },
+  {
+    "q": "He _______ this difficult grammar rule for a long time.",
+    "options": [
+      "has understood (समझ लिया है/समझता है)",
+      "has been understanding (समझता आ रहा है)",
+      "is understanding (समझ रहा है)",
+      "understanded (गलत रूप)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has understood (समझ लिया है/समझता है)\n\n**Grammar Rule:** 'Understand' (समझना) एक Stative Verb है जो मानसिक स्थिति को दर्शाती है। इसका प्रयोग continuous/progressive रूपों में नहीं किया जाता। अतः लंबी अवधि से समझने की स्थिति को Present Perfect (has/have + V3) में ही व्यक्त करेंगे।\n\n**Example:**\nHe has understood this rule for a long time. (वह काफी समय से इस नियम को समझता है।)\n\n**Identification Trick:** 'Understand' एक stative verb है, 'for a long time' के साथ इसका Present Perfect रूप (has understood) ही व्याकरण सम्मत है।\n\n**Caution:** 'understand' का V3 रूप 'understood' होता है, 'understanded' जैसा कोई शब्द नहीं होता।",
+    "elimination": "**has been understanding (समझता आ रहा है):** 'understand' का continuous/progressive रूप में प्रयोग वर्जित है क्योंकि यह एक मानसिक स्थिति है।\n\n**is understanding (समझ रहा है):** Present Continuous में stative verbs का प्रयोग अमान्य है।\n\n**understanded (गलत रूप):** अंग्रेजी में 'understanded' कोई शब्द नहीं है, यह एक व्याकरणिक भूल है (V3 is understood)."
+  },
+  {
+    "q": "I _______ a strange sound in the kitchen last night.",
+    "options": [
+      "heard (सुना)",
+      "have heard (सुना है)",
+      "hear (सुनता हूँ)",
+      "was hearing (सुन रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** heard (सुना)\n\n**Grammar Rule:** 'Last night' (कल रात) एक निश्चित भूतकालिक समय सूचक (Past Time Marker) है, जिसके साथ क्रिया हमेशा Simple Past Tense (V2) में प्रयुक्त होती है।\n\n**Example:**\nI heard a strange sound last night. (मैंने कल रात एक अजीब आवाज़ सुनी।)\n\n**Identification Trick:** वाक्य में 'last night' दिखने पर सीधे क्रिया का दूसरा रूप (V2 - heard) चुनें।\n\n**Caution:** 'have heard last night' लिखना व्याकरण सम्मत नहीं है।",
+    "elimination": "**have heard (सुना है):** 'last night' के साथ Present Perfect (have heard) का प्रयोग वर्जित है क्योंकि कार्य पूर्णतः अतीत में समाप्त हो चुका है।\n\n**hear (सुनता हूँ):** यह Simple Present Tense है, जो वर्तमान आदत बताता है, कल रात की विशिष्ट घटना को नहीं।\n\n**was hearing (सुन रहा था):** 'hear' (perception की क्रिया) का प्रयोग सामान्यतः continuous रूप में नहीं होता, और यहाँ घटना के पूरे होने की बात है।"
+  },
+  {
+    "q": "The teacher _______ us a new story yesterday afternoon.",
+    "options": [
+      "taught (पढ़ाया/सुनाया)",
+      "has taught (पढ़ाया है)",
+      "teaches (पढ़ाता है)",
+      "was teaching (पढ़ा रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** taught (पढ़ाया/सुनाया)\n\n**Grammar Rule:** 'Yesterday afternoon' (कल दोपहर) एक विशिष्ट भूतकाल का समय है, जिसके कारण वाक्य में Simple Past Tense (V2) की क्रिया का प्रयोग अनिवार्य है।\n\n**Example:**\nThe teacher taught us a new story yesterday. (शिक्षक ने कल हमें एक नई कहानी पढ़ाई।)\n\n**Identification Trick:** वाक्य में 'yesterday' आने पर हमेशा क्रिया का दूसरा रूप (V2 - taught) लगाएँ।\n\n**Caution:** 'teaches' का प्रयोग रोज़ की आदत के लिए होता है, कल दोपहर की घटना के लिए नहीं।",
+    "elimination": "**has taught (पढ़ाया है):** Present Perfect का प्रयोग 'yesterday' के साथ व्याकरण विरुद्ध है।\n\n**teaches (पढ़ाता है):** Simple Present Tense आदत बताता है, अतीत के निश्चित समय की क्रिया को नहीं।\n\n**was teaching (पढ़ा रहा था):** यह Past Continuous है, जो कार्य के जारी रहने को दिखाता, पर यहाँ पढ़ाने की क्रिया पूर्ण होने का बोध है।"
+  },
+  {
+    "q": "My uncle _______ from Delhi two days ago.",
+    "options": [
+      "returned (लौटे)",
+      "has returned (लौटे हैं)",
+      "returns (लौटते हैं)",
+      "is returning (लौट रहे हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** returned (लौटे)\n\n**Grammar Rule:** 'Ago' (पहले) शब्द भूतकाल के निश्चित समय को दर्शाता है। इसलिए इसके साथ हमेशा Simple Past Tense (V2) का प्रयोग होता है।\n\n**Example:**\nMy uncle returned from Delhi two days ago. (मेरे चाचा दो दिन पहले दिल्ली से लौटे।)\n\n**Identification Trick:** वाक्य में 'days ago' या 'weeks ago' दिखने पर Simple Past (V2 - returned) चुनें।\n\n**Caution:** 'has returned two days ago' लिखना अंग्रेजी व्याकरण के नियमों के अनुसार पूर्णतः अशुद्ध है।",
+    "elimination": "**has returned (लौटे हैं):** Present Perfect का प्रयोग 'ago' के साथ नहीं किया जाता क्योंकि 'ago' अतीत के समय को निश्चित करता है।\n\n**returns (लौटते हैं):** यह Simple Present Tense है, जो रोज़ की आदत को दिखाता है।\n\n**is returning (लौट रहे हैं):** Present Continuous Tense का प्रयोग दो दिन पहले समाप्त हुए कार्य के लिए नहीं हो सकता।"
+  },
+  {
+    "q": "Isaac Newton _______ the laws of gravitation.",
+    "options": [
+      "discovered (खोज की)",
+      "has discovered (खोज की है)",
+      "discovers (खोज करता है)",
+      "was discovering (खोज कर रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** discovered (खोज की)\n\n**Grammar Rule:** ऐतिहासिक घटनाओं (Historical Events) या अतीत में हो चुकी वैज्ञानिक खोजों के लिए हमेशा Simple Past Tense (V2) का प्रयोग होता है, क्योंकि वे घटनाएँ वर्तमान समय से जुड़ी नहीं हैं।\n\n**Example:**\nNewton discovered the laws of gravitation. (न्यूटन ने गुरुत्वाकर्षण के नियमों की खोज की।)\n\n**Identification Trick:** ऐतिहासिक हस्तियों (जैसे Newton, Shakespeare) के कार्यों के लिए Simple Past (V2) का प्रयोग करें।\n\n**Caution:** 'Newton has discovered...' लिखना ऐतिहासिक तथ्यों के साथ गलत है।",
+    "elimination": "**has discovered (खोज की है):** Present Perfect Tense ऐतिहासिक भूतकाल के लिए गलत है क्योंकि न्यूटन की खोज पूरी तरह अतीत में हो चुकी है।\n\n**discovers (खोज करता है):** Simple Present Tense सामान्य या चिरंतन सत्यों के लिए होता है, ऐतिहासिक घटना के लिए नहीं।\n\n**was discovering (खोज कर रहा था):** Past Continuous Tense कार्य की निरंतरता दिखाता है, पर यहाँ खोज पूरी होने का बोध है।"
+  },
+  {
+    "q": "It is high time we _______ playing tennis.",
+    "options": [
+      "started (शुरू कर दिया)",
+      "start (शुरू करें)",
+      "shall start (शुरू करेंगे)",
+      "are starting (शुरू कर रहे हैं)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** started (शुरू कर दिया)\n\n**Grammar Rule:** जब वाक्य में 'It is time', 'It is high time' या 'It is about time' का प्रयोग हो, तो उसके बाद आने वाले Clause में हमेशा Simple Past Tense (V2) का प्रयोग किया जाता है। यह वर्तमान की अत्यंत देरी को दिखाता है।\n\n**Example:**\nIt is high time we started playing tennis. (यह सही समय है कि हम टेनिस खेलना शुरू कर दें।)\n\n**Identification Trick:** 'It is high time' या 'It is time' के बाद Subject आने पर क्रिया का दूसरा रूप (V2 - started) लगाएँ।\n\n**Caution:** बोलचाल में 'It is high time we start' बोल दिया जाता है, जो कि व्याकरण के अनुसार अशुद्ध है।",
+    "elimination": "**start (शुरू करें):** Simple Present का प्रयोग 'It is high time' के बाद व्याकरणिक रूप से गलत माना जाता है।\n\n**shall start (शुरू करेंगे):** Future Tense का प्रयोग इस बनावट में वर्जित है।\n\n**are starting (शुरू कर रहे हैं):** Present Continuous का प्रयोग इस विशिष्ट बनावट में संभव नहीं है।"
+  },
+  {
+    "q": "I have no money because someone _______ my wallet.",
+    "options": [
+      "has stolen (चुरा लिया है)",
+      "stole (चुराया)",
+      "steals (चुराता है)",
+      "was stealing (चुरा रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** has stolen (चुरा लिया है)\n\n**Grammar Rule:** जब भूतकाल में कोई काम हुआ हो, लेकिन उसका परिणाम या प्रभाव वर्तमान से सीधा जुड़ा हो (जैसे: पैसे न होना क्योंकि बटुआ चोरी हो गया है), तो Present Perfect Tense (has/have + V3) का प्रयोग होता है।\n\n**Example:**\nI have no money because someone has stolen my wallet. (मेरे पास पैसे नहीं हैं क्योंकि किसी ने मेरा बटुआ चुरा लिया है।)\n\n**Identification Trick:** वाक्य में वर्तमान स्थिति ('I have no money') चोरी होने के कार्य का सीधा परिणाम है, इसलिए Present Perfect चुनें।\n\n**Caution:** यदि वाक्य में 'yesterday' लिखा होता, तो 'stole' (V2) सही होता, पर वर्तमान प्रभाव होने के कारण 'has stolen' सही है।",
+    "elimination": "**stole (चुराया):** यह Simple Past है। यह केवल अतीत की घटना बताता है, वर्तमान में पैसे न होने से सीधा व्याकरणिक संबंध नहीं स्थापित करता।\n\n**steals (चुराता है):** यह Simple Present है जो आदत बताता है, एक बार की बटुआ चोरी को नहीं।\n\n**was stealing (चुरा रहा था):** यह Past Continuous Tense है, जो दिखाता है कि बटुआ चुराने का काम जारी था, जो यहाँ अप्रासंगिक है।"
+  },
+  {
+    "q": "He _______ for London two hours ago, so he must be on the way.",
+    "options": [
+      "left (रवाना हुआ)",
+      "has left (रवाना हुआ है)",
+      "leaves (रवाना होता है)",
+      "was leaving (रवाना हो रहा था)"
+    ],
+    "ans": 0,
+    "explanation": "**Answer:** left (रवाना हुआ)\n\n**Grammar Rule:** 'Ago' (पहले) शब्द भूतकाल के निश्चित समय को दर्शाता है, इसलिए इसके साथ हमेशा Simple Past Tense (V2) का प्रयोग होता, न कि Present Perfect Tense का।\n\n**Example:**\nHe left for London two hours ago. (वह दो घंटे पहले लंदन के लिए रवाना हुआ।)\n\n**Identification Trick:** वाक्य में 'two hours ago' देखने पर सीधे क्रिया का दूसरा रूप (V2 - left) लगाएँ।\n\n**Caution:** 'has left two hours ago' लिखना व्याकरणिक रूप से गलत है क्योंकि Present Perfect के साथ 'ago' का प्रयोग वर्जित है।",
+    "elimination": "**has left (रवाना हुआ है):** Present Perfect Tense का प्रयोग 'ago' जैसे भूतकालिक समय सूचक के साथ नहीं किया जाता।\n\n**leaves (रवाना होता है):** यह Simple Present Tense है जो रोज़ की आदत बताता है, दो घंटे पहले की क्रिया को नहीं।\n\n**was leaving (रवाना हो रहा था):** यह Past Continuous Tense है, जो दिखाता है कि वह दो घंटे पहले रवाना हो रहा था (काम जारी था), जबकि यहाँ काम समाप्त होने की बात है।"
+  }
+]
